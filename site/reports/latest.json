@@ -1,44 +1,26 @@
 {
  "schema_version": 1,
- "id": "2026-12-14T0917Z",
- "generated_at": "2026-12-14T09:17:10Z",
+ "id": "2026-12-15T1511Z",
+ "generated_at": "2026-12-15T15:11:14Z",
  "timezone": "America/Denver",
  "activity": "speedflying",
  "run": {
   "trigger": "schedule",
   "model": "claude-opus-5-5",
-  "commit": "0a0a4bb4af5227e57096c8e2b5316d91f9a4708d"
+  "commit": "961034c81b37f0176364f42d510ad7605f010081"
  },
  "slots": [
   {
    "id": "d1-am",
-   "date": "2026-12-14",
-   "part": "am",
-   "label": "Mon AM",
-   "basis": "forecast+obs",
-   "starts_at": "2026-12-14T14:42:40Z",
-   "ends_at": "2026-12-14T19:00:00Z"
-  },
-  {
-   "id": "d1-pm",
-   "date": "2026-12-14",
-   "part": "pm",
-   "label": "Mon PM",
-   "basis": "forecast",
-   "starts_at": "2026-12-14T19:00:00Z",
-   "ends_at": "2026-12-15T00:01:30Z"
-  },
-  {
-   "id": "d2-am",
    "date": "2026-12-15",
    "part": "am",
    "label": "Tue AM",
-   "basis": "forecast",
+   "basis": "forecast+obs",
    "starts_at": "2026-12-15T14:43:23Z",
    "ends_at": "2026-12-15T19:00:00Z"
   },
   {
-   "id": "d2-pm",
+   "id": "d1-pm",
    "date": "2026-12-15",
    "part": "pm",
    "label": "Tue PM",
@@ -47,7 +29,7 @@
    "ends_at": "2026-12-16T00:01:42Z"
   },
   {
-   "id": "d3-am",
+   "id": "d2-am",
    "date": "2026-12-16",
    "part": "am",
    "label": "Wed AM",
@@ -56,13 +38,31 @@
    "ends_at": "2026-12-16T19:00:00Z"
   },
   {
-   "id": "d3-pm",
+   "id": "d2-pm",
    "date": "2026-12-16",
    "part": "pm",
    "label": "Wed PM",
    "basis": "forecast",
    "starts_at": "2026-12-16T19:00:00Z",
    "ends_at": "2026-12-17T00:01:55Z"
+  },
+  {
+   "id": "d3-am",
+   "date": "2026-12-17",
+   "part": "am",
+   "label": "Thu AM",
+   "basis": "forecast",
+   "starts_at": "2026-12-17T14:44:42Z",
+   "ends_at": "2026-12-17T19:00:00Z"
+  },
+  {
+   "id": "d3-pm",
+   "date": "2026-12-17",
+   "part": "pm",
+   "label": "Thu PM",
+   "basis": "forecast",
+   "starts_at": "2026-12-17T19:00:00Z",
+   "ends_at": "2026-12-18T00:02:11Z"
   }
  ],
  "groups": [
@@ -70,13 +70,13 @@
    "id": "salt-lake-city-area",
    "name": "Salt Lake City Area",
    "synoptic": {
-    "summary": "A weak wave brings light snow overnight that tapers off Monday, with flow from 335°–350° at 18–28 kt 3,500–5,300 ft above the landings over a shallow, cold layer of 120°–180° valley wind. A short-lived ridge builds Monday night into Tuesday, then a cold front reaches northern Utah Tuesday afternoon/evening: the launch forecast swings to 320°–350° from about 14:00 Tuesday, with 290°–315° flow aloft at 15–26 kt and gusts to 22–25 kt. Behind it Wednesday is colder, clear and very light at all levels. Convective risk is negligible (thunder 0–2%). The usual afternoon switch to 320°–360° does not happen Monday or Wednesday; valley wind stays 120°–180° all day.",
-    "afd_excerpt": "This will be short-lived as another cold front pushes through on Tuesday night. The current timing with the most recent guidance has this front moving through northern Utah in time for the evening commute.",
+    "summary": "A trough off the coast pushes a cold front through the Wasatch Front this afternoon: the NWS aviation discussion times it at Salt Lake airport for 13:00–16:00. Ahead of it, flow at POM is from 150°–170° at 10–16 kt in the valley and turning 270°–290° and strengthening aloft (19–28 kt 5,300 ft above landing). Behind it, flow switches to 320°–340° and gusts — Salt Lake TAF 320° 12 G22 kt, Provo TEMPO 340° 15 G26 kt early evening, terrain gusts forecast at 60–75 mph (~52–65 kt) — with a 30% chance of a short burst of snow. Winds weaken quickly overnight; Wednesday is cold with a very light gradient, and Thursday a grazing trough to the north brings flow from 290°–310° aloft (35–44 kt about 9,000 ft above landing, 10–16 kt at 5,300 ft) but light surface wind. Pressure at Salt Lake has fallen 6 mb in 18 h ahead of the front.",
+    "afd_excerpt": "A trough is currently situated off the Washington coast and will bring a cold front through the region tomorrow afternoon and evening. Pre-frontal temperatures will rise into the low to mid 40s along the Wasatch Front during the afternoon before a cold airmass is ushered in behind the frontal passage.",
     "pressure": {
-     "system": "high",
-     "value_mb": 1026.6,
+     "system": "front",
+     "value_mb": 1020.2,
      "trend": "falling",
-     "significance": "1026.6 mb at Salt Lake airport (01:54 MST), down from 1030.3 mb 15 h earlier as the weak wave passes. High pressure keeps the gradient light at the surface, but the drop and the Tuesday front mean the pattern is unsettled until Wednesday."
+     "significance": "Salt Lake airport sea-level pressure 1020.2 mb at 07:54, down from 1026.5 mb 18 h earlier and 3.6 mb in the last 6 h — the cold front is approaching. Expect a sharp shift and gusts this afternoon, then rising pressure and a light gradient Wednesday."
     },
     "links": [
      {
@@ -98,28 +98,29 @@
     ]
    },
    "observations": {
-    "as_of": "2026-12-14T08:50:00Z",
-    "summary": "Overnight readings around 01:45–01:50 MST, about 6 h before the morning slot, so they say little about the morning itself. Utah Valley drainage is running at 120°–160°: Lehi 13 kt, Spanish Fork 12 kt, Alpine 7 kt, Provo 3 kt. Salt Lake airport has 120° at 5 kt under cloud. The Point of the Mountain station shows light 335°–30° at 3 kt, so the point itself sits in a transition zone. Spanish Fork and Alpine's newest readings (01:50) have no wind, so their 01:45/01:40 values are shown. South Valley Regional's newest reading is 01:15 (220° at 2 kt). Draper returned no data.",
+    "as_of": "2026-12-15T14:26:00Z",
+    "summary": "At about 07:05–07:26 the morning drainage is running strongly: Spanish Fork 153° 16 kt, Alpine 170° 11 kt, Lehi 148° 11 kt, Salt Lake airport 170° 7 kt; Provo calm. Adding the 3–8 kt elevation correction puts POM South launch at roughly 14–24 kt from 150°–170° — matches the launch forecast (150° 11 G18 kt). The Point of the Mountain station last reported at 05:55 (133° 3 G7 kt), over 2 h before this run — treat it as old, not current. Draper has no data and South Valley Regional reports no wind values.",
     "stations": [
      {
       "id": "E7701",
       "name": "Point of the Mountain",
       "url": "https://www.weather.gov/wrh/timeseries?site=E7701&hours=72",
       "wind": {
-       "dir_deg": 30,
-       "speed_kt": 3
+       "dir_deg": 133,
+       "speed_kt": 3,
+       "gust_kt": 7
       },
-      "summary": "01:45 MST; 335°–30° at 3 kt since 01:15, calm at 00:45."
+      "summary": "Last report 05:55 (12:55 UTC), over 2 h old at run time — not current."
      },
      {
       "id": "FPS",
       "name": "Spanish Fork",
       "url": "https://www.weather.gov/wrh/timeseries?site=FPS&hours=72",
       "wind": {
-       "dir_deg": 150,
-       "speed_kt": 12
+       "dir_deg": 153,
+       "speed_kt": 16
       },
-      "summary": "01:45 MST (01:50 reading had no wind); steady 150°–158° at 10–12 kt drainage."
+      "summary": "07:20; 153°–168° at 14–16 kt over the last half hour — strong drainage."
      },
      {
       "id": "UT7",
@@ -132,55 +133,51 @@
       "name": "Alpine",
       "url": "https://www.weather.gov/wrh/timeseries?site=UTALP&hours=72",
       "wind": {
-       "dir_deg": 150,
-       "speed_kt": 7
+       "dir_deg": 170,
+       "speed_kt": 11
       },
-      "summary": "01:40 MST (01:50 reading had no wind); 141°–153° at 7–9 kt."
+      "summary": "07:20; steady 160°–171° at 11–13 kt."
      },
      {
       "id": "F3671",
       "name": "Lehi",
       "url": "https://www.weather.gov/wrh/timeseries?site=F3671&hours=72",
       "wind": {
-       "dir_deg": 136,
-       "speed_kt": 13
+       "dir_deg": 148,
+       "speed_kt": 11
       },
-      "summary": "01:46 MST; 121°–136° at 4–13 kt."
+      "summary": "07:26; 148°–156° at 10–14 kt."
      },
      {
       "id": "KSVR",
       "name": "South Valley Regional",
       "url": "https://www.weather.gov/wrh/timeseries?site=KSVR&hours=72",
-      "wind": {
-       "dir_deg": 220,
-       "speed_kt": 2
-      },
-      "summary": "01:15 MST; 200°–230° easing from 7 to 2 kt."
+      "summary": "No wind values in the last 6 reports (one 18 kt gust at 05:15, no direction)."
      },
      {
       "id": "KSLC",
       "name": "Salt Lake Intl",
       "url": "https://www.weather.gov/wrh/timeseries?site=KSLC&hours=72",
       "wind": {
-       "dir_deg": 120,
-       "speed_kt": 5
+       "dir_deg": 170,
+       "speed_kt": 7
       },
-      "summary": "01:50 MST; 110°–120° at 4–6 kt, cloudy."
+      "summary": "07:05; 150°–180° at 5–7 kt, cloudy."
      },
      {
       "id": "KPVU",
       "name": "Provo",
       "url": "https://www.weather.gov/wrh/timeseries?site=KPVU&hours=72",
       "wind": {
-       "dir_deg": 130,
-       "speed_kt": 3
+       "dir_deg": 0,
+       "speed_kt": 0
       },
-      "summary": "01:50 MST; backing from 180° to 130°, 3–4 kt, cloudy."
+      "summary": "07:05; calm, earlier light and variable."
      }
     ],
     "links": [
      {
-      "label": "NWS observations map (Point of the Mountain)",
+      "label": "NWS observations map (Salt Lake City area)",
       "url": "https://www.weather.gov/wrh/hazards?obs=true&wfo=slc&center=40.48,-111.87&zoom=11"
      },
      {
@@ -211,45 +208,41 @@
      "cells": {
       "d1-am": {
        "rating": "nogo",
-       "chance": 25,
-       "confidence": "low",
-       "headline": "150° at launch, below the 160° rotor cut-off until about 11:00; light snow tapering",
-       "window": "11:00–12:00",
+       "chance": 20,
+       "confidence": "medium",
+       "headline": "Strong pre-frontal drainage from 150° at 11 G18 kt — at the rotor cut-off and in the orange speed band",
        "wind": {
         "launch": {
          "dir_deg": 150,
          "speed_kt": [
-          5,
-          6
+          11,
+          11
          ],
-         "gust_kt": [
-          9,
-          10
-         ]
+         "gust_kt": 18
         },
         "aloft": [
          {
-          "level": "1,900 ft above landing",
-          "dir_deg": 345,
+          "level": "1,800 ft above landing",
+          "dir_deg": 182,
           "speed_kt": [
-           6,
-           8
+           8,
+           12
           ]
          },
          {
           "level": "3,500 ft above landing",
-          "dir_deg": 346,
+          "dir_deg": 240,
           "speed_kt": [
-           18,
-           20
+           4,
+           12
           ]
          },
          {
           "level": "5,300 ft above landing",
-          "dir_deg": 348,
+          "dir_deg": 280,
           "speed_kt": [
-           26,
-           28
+           15,
+           22
           ]
          }
         ]
@@ -258,61 +251,55 @@
         {
          "rule": "Direction",
          "result": "fail",
-         "detail": "150° 07:00–10:00 is in the red band (150°–155°). It reaches 160° (yellow) only at 11:00–12:00."
+         "detail": "Launch forecast 150° all morning — red band (150°–155°). Valley stations 148°–171°."
         },
         {
          "rule": "Speed",
-         "result": "pass",
-         "detail": "5–6 kt, gusts 9–10 kt: green (≤ 10 kt)."
-        },
-        {
-         "rule": "Rotor (hills toward ~135°, flow below 160°)",
-         "result": "fail",
-         "detail": "Launch flow is 150° until about 11:00, which is the site's rotor trigger."
-        },
-        {
-         "rule": "Rotor (lee side / flow aloft from behind)",
          "result": "warn",
-         "detail": "Flow aloft is 345° at 6–8 kt 1,900 ft above landing and 18–20 kt at 3,500 ft, coming from behind the ridge over a shallow 150° layer (mixing height 745–1,258 ft)."
+         "detail": "11 kt G18 kt at launch (orange, ≤ 20 kt). Valley obs 11–16 kt + 3–8 kt correction → 14–24 kt."
+        },
+        {
+         "rule": "Rotor (flow below 160°)",
+         "result": "fail",
+         "detail": "Surface flow 150° forecast; Lehi 148°, Spanish Fork 153° — rotor off the hills toward ~135°."
+        },
+        {
+         "rule": "Rotor (bowl, flow from ~270°)",
+         "result": "warn",
+         "detail": "Flow aloft turning to 270°–286° at 19–22 kt 5,300 ft above landing by 10:00–11:00."
         },
         {
          "rule": "Mixing down",
          "result": "warn",
-         "detail": "Flow at 5,300 ft above landing is 26–28 kt from 348°. Mixing height stays low (745 ft, then 1,258 ft from 11:00), so it should stay aloft, but any mixing turns it into tail wind."
+         "detail": "5,300 ft above landing at 19–22 kt by 10:00–11:00; mixing height jumps from ~1,000 ft to ~2,400 ft at 11:00."
         },
         {
-         "rule": "Precipitation",
-         "result": "warn",
-         "detail": "Light snow tapers through the day; precip 8–10%, sky 80–84%. The discussion expects ceilings below 6,000 ft with mountain obscuration."
-        },
-        {
-         "rule": "Convection",
+         "rule": "Precipitation / convection",
          "result": "pass",
-         "detail": "Thunder 0%."
+         "detail": "Precipitation 2–3%, thunder 0% before noon."
         },
         {
          "rule": "Observations vs forecast",
-         "result": "warn",
-         "detail": "At 01:45 MST the Point of the Mountain station read 30° at 3 kt while Utah Valley drained at 136°–150°, 12–13 kt (Lehi, Spanish Fork). The forecast has 150° at 5 kt, so the stations and the forecast disagree."
+         "result": "pass",
+         "detail": "Valley obs (150°–170°, 10–16 kt) agree with the launch forecast. Point of the Mountain station last reported 05:55 — old."
         }
        ],
        "warnings": [
         {
          "severity": "abort",
-         "title": "Flow below 160° — rotor off the hills",
-         "why": "With wind below 160° the hills toward ~135° from launch put turbulent air across the launch.",
-         "triggered_by": "NWS launch forecast 150° 07:00–10:00",
-         "investigate": "Wait until the sock holds 160° or more steadily; reject while it sits at 150°."
+         "title": "Flow from 150° — rotor off the hills to ~135°",
+         "why": "Below 160° the drainage crosses the hills toward ~135° from launch before reaching the face, and arrives turbulent.",
+         "triggered_by": "Launch forecast 150° 11 G18 kt (NWS hourly); Lehi 148°, Spanish Fork 153° at ~07:20",
+         "investigate": "Sock direction at launch — wait for a steady 160° or more; otherwise don't launch."
         },
         {
          "severity": "caution",
-         "title": "Flow aloft from 345° — from behind the ridge",
-         "why": "A shallow cold layer is flowing up the face while stronger air above comes from behind the hill. The boundary between them can be turbulent near the ridgetop.",
-         "triggered_by": "GFS 345°–348° at 18–28 kt, 3,500–5,300 ft above landing",
-         "investigate": "Check whether the Point of the Mountain station is showing 330°–30°. Watch for a sock that flips or cycles."
+         "title": "Strong drainage, gusts near 20 kt",
+         "triggered_by": "Spanish Fork 16 kt, Alpine 11–13 kt; launch forecast G18 kt",
+         "investigate": "Gust spread on the sock; a wind increase before launch → do not launch."
         }
        ],
-       "explanation": "The forecast keeps launch wind at 150° until about 11:00. That is the red edge of the rose and the site's rotor trigger, so most of the morning is out. A short chance opens 11:00–12:00 if the wind reaches 160°. Above a shallow cold layer, flow aloft comes from behind the hill (345°, 18–28 kt). Overnight the point itself showed 30° at 3 kt while Utah Valley drained at 12–13 kt, so confidence is low. Light snow and low cloud are tapering.",
+       "explanation": "Ahead of today's cold front the morning drainage is strong: valley stations show 150°–170° at 10–16 kt, which corrects to roughly 14–24 kt at launch, and the launch forecast holds 150° 11 G18 kt all morning. 150° sits at the rotor cut-off, and wind above is turning to 270°+ and strengthening into late morning. It would only be flyable if the sock settles at 160°–195° and under ~15 kt — possible early but not forecast.",
        "sources": [
         {
          "label": "NWS hourly forecast — POM South launch",
@@ -323,12 +310,12 @@
          "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
         },
         {
-         "label": "NWS forecast discussion (Salt Lake City)",
-         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
-        },
-        {
          "label": "Airport forecasts — Salt Lake & Provo (TAF)",
          "url": "https://aviationweather.gov/api/data/taf?ids=KSLC,KPVU&format=json"
+        },
+        {
+         "label": "Spanish Fork station",
+         "url": "https://www.weather.gov/wrh/timeseries?site=FPS&hours=72"
         },
         {
          "label": "Point of the Mountain station",
@@ -337,269 +324,29 @@
        ]
       },
       "d1-pm": {
-       "rating": "marginal",
-       "chance": 55,
-       "confidence": "medium",
-       "headline": "Unusual afternoon: 160°–180° at 4–6 kt holds instead of switching, with 340° flow aloft overhead",
-       "window": "13:00–16:30",
-       "wind": {
-        "launch": {
-         "dir_deg": 180,
-         "speed_kt": [
-          4,
-          6
-         ],
-         "gust_kt": [
-          8,
-          10
-         ]
-        },
-        "aloft": [
-         {
-          "level": "1,900 ft above landing",
-          "dir_deg": 342,
-          "speed_kt": [
-           4,
-           8
-          ]
-         },
-         {
-          "level": "3,500 ft above landing",
-          "dir_deg": 338,
-          "speed_kt": [
-           13,
-           18
-          ]
-         },
-         {
-          "level": "5,300 ft above landing",
-          "dir_deg": 352,
-          "speed_kt": [
-           21,
-           25
-          ]
-         }
-        ]
-       },
-       "checks": [
-        {
-         "rule": "Direction",
-         "result": "pass",
-         "detail": "160° at 12:00–13:00 (yellow), 180° at 14:00–16:00 (green), back to 150° (red) at 17:00."
-        },
-        {
-         "rule": "Speed",
-         "result": "pass",
-         "detail": "4–6 kt, gusts 8–10 kt: green."
-        },
-        {
-         "rule": "Rotor (flow below 160°)",
-         "result": "pass",
-         "detail": "160°–180° from 12:00 to 16:00; 150° returns at 17:00, near sunset."
-        },
-        {
-         "rule": "Rotor (lee side / flow aloft from behind)",
-         "result": "warn",
-         "detail": "Flow aloft is 335°–343° at 4–8 kt 1,900 ft above landing and 13–18 kt at 3,500 ft, from behind the ridge. Mixing height is 1,258 ft."
-        },
-        {
-         "rule": "Rotor (bowl, flow from ~270°)",
-         "result": "pass",
-         "detail": "No 270° flow at launch or aloft."
-        },
-        {
-         "rule": "Mixing down",
-         "result": "warn",
-         "detail": "21–25 kt from 345°–353° at 5,300 ft above landing. A deeper mixed layer than forecast would bring tail wind."
-        },
-        {
-         "rule": "Diurnal pattern",
-         "result": "warn",
-         "detail": "The usual afternoon switch to 320°–360° is not forecast. Valley flow stays 150°–180° (discussion: winds from the south through Monday night)."
-        },
-        {
-         "rule": "Thermal turbulence",
-         "result": "pass",
-         "detail": "Overcast (sky 78–84%) December afternoon, mixing height 1,258 ft: weak thermals."
-        },
-        {
-         "rule": "Precipitation",
-         "result": "warn",
-         "detail": "Precip 8–10% as the light snow ends; low ceilings possible."
-        },
-        {
-         "rule": "Convection",
-         "result": "pass",
-         "detail": "Thunder 0%."
-        }
-       ],
-       "warnings": [
-        {
-         "severity": "caution",
-         "title": "Flow aloft from 340° above a shallow layer from 180°",
-         "why": "The launch is loaded by a thin cold layer while the air above comes from behind the hill. If the layer thins or the upper flow mixes down, the launch goes to tail and rotor quickly.",
-         "triggered_by": "GFS 332°–344° at 13–18 kt, 3,500 ft above landing; mixing height 1,258 ft",
-         "investigate": "Watch the sock for cycling or flips toward 330°–30°. Check the Point of the Mountain station: a reading of 330°–30° means the upper flow is reaching the point."
-        }
-       ],
-       "explanation": "Speed and direction fit from about 13:00 to 16:30 (160°–180°, 4–6 kt). It is marginal because 13–25 kt of flow from 340° runs over the hill above a shallow layer, and the site already showed 30° overnight. The normal afternoon switch is not forecast, so this side, not POM North, is the one to watch. It goes if the sock stays steady at 165°–195° with no cycling.",
-       "sources": [
-        {
-         "label": "NWS hourly forecast — POM South launch",
-         "url": "https://api.weather.gov/gridpoints/SLC/98,162"
-        },
-        {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
-        },
-        {
-         "label": "NWS forecast discussion (Salt Lake City)",
-         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
-        },
-        {
-         "label": "Airport forecasts — Salt Lake & Provo (TAF)",
-         "url": "https://aviationweather.gov/api/data/taf?ids=KSLC,KPVU&format=json"
-        }
-       ]
-      },
-      "d2-am": {
-       "rating": "marginal",
-       "chance": 45,
-       "confidence": "medium",
-       "headline": "Good direction (160°–170°) but 10 kt gusting 15–17 kt ahead of the front; early is best",
-       "window": "07:45–09:30",
-       "wind": {
-        "launch": {
-         "dir_deg": 160,
-         "speed_kt": [
-          9,
-          10
-         ],
-         "gust_kt": [
-          15,
-          17
-         ]
-        },
-        "aloft": [
-         {
-          "level": "1,900 ft above landing",
-          "dir_deg": 185,
-          "speed_kt": [
-           8,
-           10
-          ]
-         },
-         {
-          "level": "3,500 ft above landing",
-          "dir_deg": 258,
-          "speed_kt": [
-           7,
-           13
-          ]
-         },
-         {
-          "level": "5,300 ft above landing",
-          "dir_deg": 288,
-          "speed_kt": [
-           19,
-           23
-          ]
-         }
-        ]
-       },
-       "checks": [
-        {
-         "rule": "Direction",
-         "result": "pass",
-         "detail": "150° at 07:00 (red), then 160° 08:00–10:00 (yellow) and 170° 11:00–12:00 (green)."
-        },
-        {
-         "rule": "Speed",
-         "result": "warn",
-         "detail": "9–10 kt with gusts 15–17 kt: orange (≤ 20 kt) from 08:00 on; gusts reach 17 kt from 11:00."
-        },
-        {
-         "rule": "Rotor (flow below 160°)",
-         "result": "warn",
-         "detail": "150° at 07:00; 160°+ from 08:00."
-        },
-        {
-         "rule": "Rotor (bowl, flow from ~270°)",
-         "result": "warn",
-         "detail": "255°–263° at 7–11 kt 3,500 ft above landing through the morning."
-        },
-        {
-         "rule": "Mixing down",
-         "result": "warn",
-         "detail": "19–23 kt from 287° at 5,300 ft above landing. Mixing height jumps from 1,119 ft to 2,186 ft at 11:00."
-        },
-        {
-         "rule": "Pre-frontal / precipitation",
-         "result": "warn",
-         "detail": "Shortwave ridge ahead of the Tuesday front; precip 20% from 11:00, sky 19–38%."
-        },
-        {
-         "rule": "Convection",
-         "result": "pass",
-         "detail": "Thunder 0%."
-        }
-       ],
-       "warnings": [
-        {
-         "severity": "caution",
-         "title": "Wind increasing from about 10:00–11:00",
-         "why": "As the mixed layer deepens ahead of the front, the 20+ kt flow above mixes down and gusts climb at launch.",
-         "triggered_by": "Launch gusts 16 → 17 kt; 287° at 19–23 kt 5,300 ft above landing; mixing height 2,186 ft from 11:00",
-         "investigate": "Fly early. If the sock or the Spanish Fork station shows a step up in speed before launch, don't launch."
-        },
-        {
-         "severity": "info",
-         "title": "Flow from ~260° aloft — bowl rotor",
-         "why": "Flow from ~270° makes a rotor in the west-end bowl.",
-         "triggered_by": "GFS 255°–263° at 7–11 kt, 3,500 ft above landing",
-         "investigate": "Avoid the west end; watch for turbulence on that side."
-        }
-       ],
-       "explanation": "Direction suits the launch, but this is a breezy pre-frontal morning: sustained 9–10 kt with gusts of 15–17 kt puts it in the orange band. Mixing should push gusts up from late morning. The first two hours after sunrise give the best chance. Lighter gusts than forecast would make it a go; a step up in the valley stations before launch makes it a no-go.",
-       "sources": [
-        {
-         "label": "NWS hourly forecast — POM South launch",
-         "url": "https://api.weather.gov/gridpoints/SLC/98,162"
-        },
-        {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
-        },
-        {
-         "label": "NWS forecast discussion (Salt Lake City)",
-         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
-        }
-       ]
-      },
-      "d2-pm": {
        "rating": "nogo",
-       "chance": 10,
-       "confidence": "medium",
-       "headline": "Cold front: wind swings to 340°–350° (tail) from about 14:00, gusts to 19 kt, snow chance",
+       "chance": 3,
+       "confidence": "high",
+       "headline": "Cold front 13:00–16:00 — wind swings to 10°–30° (tail) with gusts and possible snow",
        "wind": {
         "launch": {
-         "dir_deg": 350,
+         "dir_deg": 30,
          "speed_kt": [
-          8,
-          11
+          11,
+          12
          ],
          "gust_kt": [
-          14,
-          19
+          18,
+          21
          ]
         },
         "aloft": [
          {
           "level": "1,800 ft above landing",
-          "dir_deg": 320,
+          "dir_deg": 311,
           "speed_kt": [
-           6,
-           18
+           9,
+           27
           ]
          },
          {
@@ -607,15 +354,15 @@
           "dir_deg": 306,
           "speed_kt": [
            14,
-           20
+           28
           ]
          },
          {
           "level": "5,300 ft above landing",
-          "dir_deg": 298,
+          "dir_deg": 297,
           "speed_kt": [
            23,
-           26
+           32
           ]
          }
         ]
@@ -624,95 +371,99 @@
         {
          "rule": "Direction",
          "result": "fail",
-         "detail": "170° at 12:00–13:00, then 350° (14:00–16:00) and 340° (17:00): tail wind."
+         "detail": "150° to 13:00 (red, rotor), then 30° from 14:00 and 10° at 17:00 — tail wind."
         },
         {
          "rule": "Speed",
-         "result": "warn",
-         "detail": "10 kt g17 at 12:00–13:00; 8 kt g14 then 11 kt g19 after the shift."
-        },
-        {
-         "rule": "Rotor (lee side)",
          "result": "fail",
-         "detail": "Lee side: wind from behind the ridge puts the launch in rotor (340°–350° from 14:00; 316°–331° at 9–18 kt 1,800 ft above landing)."
+         "detail": "11–12 kt G18–21 kt at launch (orange to red)."
         },
         {
-         "rule": "Front / precipitation",
+         "rule": "Rotor / lee side",
          "result": "fail",
-         "detail": "Cold front; precip 33% at 14:00–16:00, thunder 2%."
+         "detail": "Lee side: wind from behind the ridge puts the launch in rotor once the front passes (flow 311°–333° at 21–27 kt 1,800 ft above landing by 16:00–17:00)."
         },
         {
-         "rule": "Convection",
-         "result": "warn",
-         "detail": "Thunder 2% with the front."
+         "rule": "Precipitation / convection",
+         "result": "fail",
+         "detail": "Snow 21–29% from 14:00, thunder 2%; Salt Lake TAF 30% light snow 15:00–19:00."
+        },
+        {
+         "rule": "Frontal gusts",
+         "result": "fail",
+         "detail": "Salt Lake TAF 320° 12 G22 kt from 15:00; terrain gusts forecast 60–75 mph (~52–65 kt)."
         }
        ],
        "warnings": [
         {
          "severity": "abort",
-         "title": "Frontal wind shift to tail",
-         "why": "The front turns the wind to come from behind the ridge, putting the launch in rotor, often with a sudden gust.",
-         "triggered_by": "NWS launch forecast 170° → 350° at 14:00, 340° g19 kt at 17:00",
-         "investigate": "Don't plan an afternoon flight. A sudden 300°–360° shift at Salt Lake airport marks the front's arrival."
+         "title": "Cold front — abrupt shift to a gusty tail wind",
+         "why": "The front replaces the 150° drainage with 320°–360° flow from behind the launch, so POM South goes into its own lee.",
+         "triggered_by": "Launch forecast 30° 11 G18 kt from 14:00; Salt Lake TAF 320° 12 G22 kt from 15:00; NWS discussion: front 13:00–16:00",
+         "investigate": "Don't plan this slot."
         }
        ],
-       "explanation": "The cold front arrives by mid-afternoon in the launch forecast (the discussion says the evening commute). Wind flips from 170° to 340°–350°, from behind the launch, with gusts to 19 kt and a 33% snow chance. Only 12:00–13:00 has the right direction, and that is at 10 kt g17 just ahead of the front.",
+       "explanation": "The cold front passes this afternoon. Before it, flow is 150° (rotor); after it, flow is from behind the launch with gusts near 20 kt at launch and much stronger above, plus a chance of snow. No usable window.",
        "sources": [
+        {
+         "label": "NWS forecast discussion (Salt Lake City)",
+         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
+        },
         {
          "label": "NWS hourly forecast — POM South launch",
          "url": "https://api.weather.gov/gridpoints/SLC/98,162"
         },
         {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
+         "label": "Airport forecasts — Salt Lake & Provo (TAF)",
+         "url": "https://aviationweather.gov/api/data/taf?ids=KSLC,KPVU&format=json"
         },
         {
-         "label": "NWS forecast discussion (Salt Lake City)",
-         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
+         "label": "Winds aloft forecast (GFS)",
+         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
         }
        ]
       },
-      "d3-am": {
+      "d2-am": {
        "rating": "marginal",
-       "chance": 40,
+       "chance": 50,
        "confidence": "medium",
-       "headline": "Calm and clear after the front, but 120°–150° below the rotor cut-off until about 11:00",
-       "window": "11:00–12:00",
+       "headline": "Light 160° drainage at 6 G9 kt — speed ideal, direction right at the rotor cut-off",
+       "window": "08:00–11:00",
        "wind": {
         "launch": {
-         "dir_deg": 150,
+         "dir_deg": 160,
          "speed_kt": [
           4,
           6
          ],
          "gust_kt": [
-          6,
+          7,
           10
          ]
         },
         "aloft": [
          {
           "level": "1,900 ft above landing",
-          "dir_deg": 160,
+          "dir_deg": 330,
           "speed_kt": [
-           1,
-           2
-          ]
-         },
-         {
-          "level": "3,500 ft above landing",
-          "dir_deg": 310,
-          "speed_kt": [
-           3,
+           2,
            5
           ]
          },
          {
-          "level": "5,300 ft above landing",
-          "dir_deg": 325,
+          "level": "3,600 ft above landing",
+          "dir_deg": 354,
           "speed_kt": [
-           8,
+           6,
            14
+          ]
+         },
+         {
+          "level": "5,400 ft above landing",
+          "dir_deg": 352,
+          "speed_kt": [
+           14,
+           22
           ]
          }
         ]
@@ -720,71 +471,73 @@
        "checks": [
         {
          "rule": "Direction",
-         "result": "fail",
-         "detail": "120° at 07:00 (outside the rose), 150° at 08:00–10:00 (red), 160° at 11:00–12:00 (yellow)."
+         "result": "warn",
+         "detail": "160° from 08:00 (yellow edge; 20° at 07:00 is tail). Salt Lake TAF 140° 5 kt — valley drainage may sit below 160°."
         },
         {
          "rule": "Speed",
          "result": "pass",
-         "detail": "4–6 kt, gusts 6–10 kt: green."
+         "detail": "6 kt G9–10 kt (green)."
         },
         {
          "rule": "Rotor (flow below 160°)",
-         "result": "fail",
-         "detail": "120°–150° until 10:00. The flow is light (4–5 kt), but this is the site's trigger."
+         "result": "warn",
+         "detail": "Forecast exactly 160°; TAF 140°. At 4–6 kt the rotor is weak but the direction must be checked."
         },
         {
-         "rule": "Rotor (lee side / flow aloft)",
+         "rule": "Rotor (bowl, flow from ~270°)",
          "result": "pass",
-         "detail": "Aloft 1–5 kt up to 3,500 ft above landing; 8–14 kt from 318°–329° at 5,300 ft."
+         "detail": "No flow near 270° at or near ridge height."
         },
         {
          "rule": "Mixing down",
-         "result": "pass",
-         "detail": "No 20+ kt flow at 2,000–5,500 ft above landing; mixing height 375 ft, then 1,066 ft."
+         "result": "warn",
+         "detail": "Post-frontal flow 346°–353° at 17–22 kt 5,400 ft above landing, easing through the morning; mixing height only ~1,100–1,500 ft."
         },
         {
-         "rule": "Precipitation",
+         "rule": "Precipitation / convection",
          "result": "pass",
-         "detail": "Precip 0%, sky 9–21%."
-        },
-        {
-         "rule": "Convection",
-         "result": "pass",
-         "detail": "Thunder 0%."
+         "detail": "0% precipitation, clear (5–10% sky cover)."
         }
        ],
        "warnings": [
         {
          "severity": "caution",
-         "title": "Flow below 160° — rotor off the hills",
-         "why": "Wind below 160° comes over the hills toward ~135° from launch.",
-         "triggered_by": "NWS launch forecast 120°–150° 07:00–10:00",
-         "investigate": "Wait for the sock to settle at 160° or more."
+         "title": "Direction at the 160° rotor cut-off",
+         "why": "Below 160° the flow comes over the hills toward ~135° from launch and arrives broken up.",
+         "triggered_by": "Launch forecast 160° 6 G9 kt; Salt Lake TAF 140° 5 kt",
+         "investigate": "Watch the sock: launch only on a steady 160°–205°."
+        },
+        {
+         "severity": "info",
+         "title": "Flow from ~350° aloft — tail wind if it mixes down",
+         "why": "Post-frontal flow from behind the launch sits a few thousand feet up; if heating mixes it down, POM South gets a tail wind.",
+         "triggered_by": "346°–353° at 17–22 kt 5,400 ft above landing (GFS), 07:00–10:00",
+         "investigate": "Sock swinging toward 330°–30° or going calm-to-gusty → stop."
         }
        ],
-       "explanation": "Air is calm and stable behind the front with nothing significant aloft. However, the cold-morning drainage is forecast from 120°–150°, below the site's 160° rotor limit, until about 11:00. If the sock comes around to 160°+ earlier, this becomes a go; the late-morning hour is the likely window.",
+       "explanation": "After the front, Wednesday morning returns to a light drainage, but the launch forecast sits exactly at 160° and the airport forecast at 140°, so the direction is the question, not the speed (6 G9 kt is ideal). Post-frontal flow from ~350° is still above, easing through the morning. It's a go if the sock shows a steady 160°–195°; no-go if it hangs below 160°. Very cold morning.",
        "sources": [
         {
          "label": "NWS hourly forecast — POM South launch",
          "url": "https://api.weather.gov/gridpoints/SLC/98,162"
         },
         {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
+         "label": "Airport forecasts — Salt Lake & Provo (TAF)",
+         "url": "https://aviationweather.gov/api/data/taf?ids=KSLC,KPVU&format=json"
         },
         {
-         "label": "NWS forecast discussion (Salt Lake City)",
-         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
+         "label": "Winds aloft forecast (GFS)",
+         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
         }
        ]
       },
-      "d3-pm": {
+      "d2-pm": {
        "rating": "go",
-       "chance": 75,
+       "chance": 70,
        "confidence": "medium",
-       "headline": "Light 160°–170° at 3–6 kt under clear skies, very light aloft",
-       "window": "12:00–16:30",
+       "headline": "Near calm from 170° at 3 G6 kt — light gradient, no afternoon switch forecast",
+       "window": "13:00–16:00",
        "wind": {
         "launch": {
          "dir_deg": 170,
@@ -799,27 +552,27 @@
         },
         "aloft": [
          {
-          "level": "1,800 ft above landing",
-          "dir_deg": 170,
+          "level": "1,900 ft above landing",
+          "dir_deg": 295,
           "speed_kt": [
            1,
            2
           ]
          },
          {
-          "level": "3,500 ft above landing",
-          "dir_deg": 260,
+          "level": "3,600 ft above landing",
+          "dir_deg": 341,
           "speed_kt": [
-           1,
-           3
+           5,
+           6
           ]
          },
          {
-          "level": "5,300 ft above landing",
-          "dir_deg": 305,
+          "level": "5,400 ft above landing",
+          "dir_deg": 353,
           "speed_kt": [
-           7,
-           8
+           8,
+           12
           ]
          }
         ]
@@ -828,59 +581,49 @@
         {
          "rule": "Direction",
          "result": "pass",
-         "detail": "160° at 12:00–13:00 (yellow), 170° at 14:00–16:00 (green), 160° at 17:00."
+         "detail": "160° at 12:00–13:00 (yellow), 170° at 14:00–16:00 (green), 150° at 17:00 (red, sunset drainage)."
         },
         {
          "rule": "Speed",
          "result": "pass",
-         "detail": "3–6 kt, gusts 6–10 kt: green."
+         "detail": "3–6 kt G6–10 kt (green)."
         },
         {
          "rule": "Rotor (flow below 160°)",
          "result": "pass",
-         "detail": "160°–170° all afternoon; 150° only from 20:00."
+         "detail": "160°–170° during the window; 150° only at 17:00."
         },
         {
          "rule": "Rotor (bowl, flow from ~270°)",
          "result": "pass",
-         "detail": "Aloft 249°–280° but only 1–3 kt at 3,500 ft above landing."
-        },
-        {
-         "rule": "Mixing down",
-         "result": "pass",
-         "detail": "Strongest flow 7–8 kt at 5,300 ft above landing."
+         "detail": "Flow aloft 1–2 kt at 1,900 ft above landing."
         },
         {
          "rule": "Thermal turbulence",
          "result": "pass",
-         "detail": "Clear (sky 9–12%) but cold December air, mixing height 1,066 ft and very light winds."
+         "detail": "December sun, mixing height ~1,500 ft, very light wind — weak thermals."
         },
         {
          "rule": "Diurnal pattern",
          "result": "warn",
-         "detail": "The afternoon switch to 320°–360° is again not forecast; valley wind stays 160°–170°."
+         "detail": "Forecast keeps 160°–180° all afternoon instead of the usual switch to 320°–360°; flow aloft is ~340° at 5–6 kt, so a light switch is possible."
         },
         {
-         "rule": "Precipitation",
+         "rule": "Precipitation / convection",
          "result": "pass",
-         "detail": "Precip 0%."
-        },
-        {
-         "rule": "Convection",
-         "result": "pass",
-         "detail": "Thunder 0%."
+         "detail": "0% precipitation, 5% sky cover."
         }
        ],
        "warnings": [
         {
          "severity": "info",
-         "title": "Afternoon switch not forecast",
-         "why": "Under a cold, stable post-frontal airmass the valley may not heat enough to reverse the flow, so this side keeps working.",
-         "triggered_by": "NWS launch forecast 160°–170° 12:00–17:00",
-         "investigate": "If the sock goes light and variable or swings toward 320°–360°, the switch is happening. Wait or stop."
+         "title": "Possible light switch to ~340°",
+         "why": "The usual afternoon reversal can still arrive with a gradient this light; it would put a light tail wind on POM South.",
+         "triggered_by": "Flow aloft 338°–344° at 5–6 kt 3,600 ft above landing (GFS)",
+         "investigate": "Sock direction before each launch; Salt Lake airport reporting 300°–360° hints the switch is under way."
         }
        ],
-       "explanation": "Post-frontal calm with light 160°–170° at launch, nothing meaningful aloft, and dry, clear skies. This is the best-looking slot of the three days. It is two-plus days out, so confidence is medium; a surprise afternoon switch to 320°–360° would end it.",
+       "explanation": "Wednesday afternoon is near calm under a light gradient: 3–6 kt from 160°–170° at launch, almost nothing at ridge height. That's ideal for speedflying. The risk is that the usual afternoon switch arrives after all and gives a light tail wind, and sunset drainage below 160° from about 17:00.",
        "sources": [
         {
          "label": "NWS hourly forecast — POM South launch",
@@ -889,10 +632,181 @@
         {
          "label": "Winds aloft forecast (GFS)",
          "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
+        }
+       ]
+      },
+      "d3-am": {
+       "rating": "nogo",
+       "chance": 30,
+       "confidence": "medium",
+       "headline": "Light drainage from 150° (5 G9 kt) — below the 160° rotor cut-off; switch to 350° from 11:00",
+       "wind": {
+        "launch": {
+         "dir_deg": 150,
+         "speed_kt": [
+          5,
+          7
+         ],
+         "gust_kt": [
+          9,
+          11
+         ]
+        },
+        "aloft": [
+         {
+          "level": "1,800 ft above landing",
+          "dir_deg": 280,
+          "speed_kt": [
+           0,
+           5
+          ]
+         },
+         {
+          "level": "3,500 ft above landing",
+          "dir_deg": 295,
+          "speed_kt": [
+           5,
+           8
+          ]
+         },
+         {
+          "level": "5,300 ft above landing",
+          "dir_deg": 288,
+          "speed_kt": [
+           9,
+           14
+          ]
+         }
+        ]
+       },
+       "checks": [
+        {
+         "rule": "Direction",
+         "result": "fail",
+         "detail": "150° 07:00–10:00 (red), 350° from 11:00 (tail)."
         },
         {
-         "label": "NWS forecast discussion (Salt Lake City)",
-         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
+         "rule": "Speed",
+         "result": "pass",
+         "detail": "5–7 kt G9–11 kt (green to yellow)."
+        },
+        {
+         "rule": "Rotor (flow below 160°)",
+         "result": "fail",
+         "detail": "Surface flow 150° forecast through 10:00."
+        },
+        {
+         "rule": "Rotor (bowl, flow from ~270°)",
+         "result": "warn",
+         "detail": "Flow 270°–297° at 2–6 kt 1,800–3,500 ft above landing 09:00–10:00 — light."
+        },
+        {
+         "rule": "Mixing down",
+         "result": "pass",
+         "detail": "Under 15 kt below ~5,500 ft above landing; 34–37 kt only ~9,200 ft above landing. Mixing height ~450 ft until 11:00."
+        },
+        {
+         "rule": "Precipitation / convection",
+         "result": "pass",
+         "detail": "0% precipitation."
+        }
+       ],
+       "warnings": [
+        {
+         "severity": "abort",
+         "title": "Flow from 150° — rotor off the hills to ~135°",
+         "why": "Below 160° the flow crosses the hills toward ~135° from launch and arrives turbulent.",
+         "triggered_by": "Launch forecast 150° 5–7 G9–11 kt (NWS hourly), 07:00–10:00",
+         "investigate": "Sock at launch — if it holds 160°–195° the slot becomes flyable."
+        }
+       ],
+       "explanation": "Thursday morning has light drainage, but forecast from 150° — the rotor side of the 160° cut-off — until it switches to 350° (a tail wind here) around 11:00. Speeds are fine. A 10°–20° difference on the day would make it a go, so check the sock; no airport forecast covers Thursday yet.",
+       "sources": [
+        {
+         "label": "NWS hourly forecast — POM South launch",
+         "url": "https://api.weather.gov/gridpoints/SLC/98,162"
+        },
+        {
+         "label": "Winds aloft forecast (GFS)",
+         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
+        }
+       ]
+      },
+      "d3-pm": {
+       "rating": "nogo",
+       "chance": 5,
+       "confidence": "high",
+       "headline": "Afternoon flow from 350° at 4–5 G6–10 kt — tail wind, launch in its own lee",
+       "wind": {
+        "launch": {
+         "dir_deg": 350,
+         "speed_kt": [
+          4,
+          5
+         ],
+         "gust_kt": [
+          6,
+          10
+         ]
+        },
+        "aloft": [
+         {
+          "level": "1,800 ft above landing",
+          "dir_deg": 338,
+          "speed_kt": [
+           4,
+           6
+          ]
+         },
+         {
+          "level": "3,500 ft above landing",
+          "dir_deg": 325,
+          "speed_kt": [
+           7,
+           8
+          ]
+         },
+         {
+          "level": "5,300 ft above landing",
+          "dir_deg": 308,
+          "speed_kt": [
+           14,
+           16
+          ]
+         }
+        ]
+       },
+       "checks": [
+        {
+         "rule": "Direction",
+         "result": "fail",
+         "detail": "Tail wind, 350°–0°."
+        },
+        {
+         "rule": "Speed",
+         "result": "pass",
+         "detail": "4–6 kt G6–10 kt."
+        },
+        {
+         "rule": "Rotor / lee side",
+         "result": "fail",
+         "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
+        },
+        {
+         "rule": "Precipitation / convection",
+         "result": "pass",
+         "detail": "1–5% precipitation."
+        }
+       ],
+       "explanation": "The normal afternoon switch is forecast: flow from 340°–360° all afternoon, which comes from behind POM South. Light, but a tail wind on launch — fly the north side instead.",
+       "sources": [
+        {
+         "label": "NWS hourly forecast — POM South launch",
+         "url": "https://api.weather.gov/gridpoints/SLC/98,162"
+        },
+        {
+         "label": "Winds aloft forecast (GFS)",
+         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
         }
        ]
       }
@@ -919,41 +833,38 @@
      "cells": {
       "d1-am": {
        "rating": "nogo",
-       "chance": 10,
-       "confidence": "medium",
-       "headline": "Tail wind: 140°–160° at 5–6 kt all morning",
+       "chance": 3,
+       "confidence": "high",
+       "headline": "Strong drainage from 140° at 12 G18 kt — tail wind, launch in its own lee",
        "wind": {
         "launch": {
-         "dir_deg": 150,
-         "speed_kt": [
-          5,
-          6
-         ],
-         "gust_kt": 9
+         "dir_deg": 140,
+         "speed_kt": 12,
+         "gust_kt": 18
         },
         "aloft": [
          {
-          "level": "2,000 ft above landing",
-          "dir_deg": 348,
+          "level": "1,900 ft above landing",
+          "dir_deg": 182,
           "speed_kt": [
-           6,
-           8
+           8,
+           12
           ]
          },
          {
           "level": "3,600 ft above landing",
-          "dir_deg": 346,
+          "dir_deg": 240,
           "speed_kt": [
-           18,
-           20
+           4,
+           12
           ]
          },
          {
           "level": "5,400 ft above landing",
-          "dir_deg": 348,
+          "dir_deg": 280,
           "speed_kt": [
-           26,
-           28
+           15,
+           22
           ]
          }
         ]
@@ -962,91 +873,192 @@
         {
          "rule": "Direction",
          "result": "fail",
-         "detail": "Tail wind, 140°–160°: outside every band of the rose."
+         "detail": "Tail wind, 140°–150°; valley stations 148°–171°."
         },
         {
          "rule": "Speed",
-         "result": "pass",
-         "detail": "5–6 kt, gusts 9 kt."
+         "result": "warn",
+         "detail": "12 kt G18 kt (orange)."
         },
         {
-         "rule": "Rotor (lee side)",
+         "rule": "Rotor / lee side",
          "result": "fail",
          "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
         },
         {
-         "rule": "Rotor (Steep Mountain, flow aloft ~290°–340°)",
-         "result": "warn",
-         "detail": "Flow aloft is 345°–347° at 18–20 kt 3,600 ft above landing, at the edge of the trigger arc."
+         "rule": "Rotor (Steep Mountain, flow aloft 290°–340°)",
+         "result": "pass",
+         "detail": "Flow at 5,400 ft above landing 270°–303° at 15–22 kt — at the edge of the band but under the 150° drainage."
+        },
+        {
+         "rule": "Precipitation / convection",
+         "result": "pass",
+         "detail": "2–3%."
         },
         {
          "rule": "Observations vs forecast",
-         "result": "warn",
-         "detail": "Point of the Mountain station read 335°–30° at 3 kt at 01:15–01:45 MST, onto this face, while the valleys drained at 120°–150°."
-        },
-        {
-         "rule": "Precipitation",
-         "result": "warn",
-         "detail": "Light snow tapering; precip 8–19%, low ceilings."
+         "result": "pass",
+         "detail": "Valley obs 150°–170° at 10–16 kt agree."
         }
        ],
-       "warnings": [],
-       "explanation": "The launch forecast has 140°–160° all morning, straight from behind this north-facing launch, so it sits in its own lee. The point's own station showed light 335°–30° overnight, but the forecast does not carry that into daylight. Light snow and low cloud are another reason to stay off.",
+       "explanation": "Normal morning pattern, but strong: the pre-frontal drainage blows from behind POM North at 12 G18 kt. Not flyable.",
        "sources": [
         {
          "label": "NWS hourly forecast — POM North launch",
          "url": "https://api.weather.gov/gridpoints/SLC/99,162"
         },
         {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
-        },
-        {
-         "label": "Point of the Mountain station",
-         "url": "https://www.weather.gov/wrh/timeseries?site=E7701&hours=72"
+         "label": "Alpine station",
+         "url": "https://www.weather.gov/wrh/timeseries?site=UTALP&hours=72"
         }
        ]
       },
       "d1-pm": {
        "rating": "nogo",
-       "chance": 10,
-       "confidence": "medium",
-       "headline": "No afternoon switch: 150°–180° tail wind continues, with 340° flow aloft over Steep Mountain",
+       "chance": 5,
+       "confidence": "high",
+       "headline": "Cold front: on-face flow arrives with gusts to 24 kt, snow and Steep Mountain rotor flow aloft",
        "wind": {
         "launch": {
-         "dir_deg": 170,
+         "dir_deg": 20,
          "speed_kt": [
-          4,
+          12,
+          16
+         ],
+         "gust_kt": [
+          19,
+          24
+         ]
+        },
+        "aloft": [
+         {
+          "level": "1,900 ft above landing",
+          "dir_deg": 320,
+          "speed_kt": [
+           9,
+           27
+          ]
+         },
+         {
+          "level": "3,600 ft above landing",
+          "dir_deg": 306,
+          "speed_kt": [
+           14,
+           28
+          ]
+         },
+         {
+          "level": "5,400 ft above landing",
+          "dir_deg": 297,
+          "speed_kt": [
+           23,
+           32
+          ]
+         }
+        ]
+       },
+       "checks": [
+        {
+         "rule": "Direction",
+         "result": "warn",
+         "detail": "150° (tail) to 13:00, then 20° (yellow) 14:00–16:00, 350° at 17:00."
+        },
+        {
+         "rule": "Speed",
+         "result": "fail",
+         "detail": "12 kt G19 kt to 16:00, 16 kt G24 kt from 17:00 (red). Provo TAF TEMPO 340° 15 G26 kt early evening."
+        },
+        {
+         "rule": "Rotor (Steep Mountain, flow aloft 290°–340°)",
+         "result": "fail",
+         "detail": "Post-frontal 297°–333° at 21–32 kt 1,900–5,400 ft above landing from 16:00."
+        },
+        {
+         "rule": "Precipitation / convection",
+         "result": "fail",
+         "detail": "Snow 21–31% 14:00–19:00; Salt Lake TAF 30% light snow."
+        },
+        {
+         "rule": "Frontal gusts",
+         "result": "fail",
+         "detail": "Salt Lake TAF 320° 12 G22 kt from 15:00; terrain gusts 60–75 mph (~52–65 kt) forecast."
+        }
+       ],
+       "warnings": [
+        {
+         "severity": "abort",
+         "title": "Post-frontal flow from ~300°–330° — Steep Mountain rotor",
+         "why": "Strong flow from this direction crosses Steep Mountain and breaks into rotor at launch height on the north side.",
+         "triggered_by": "GFS 297°–333° at 21–32 kt, 1,900–5,400 ft above landing, 16:00–17:00",
+         "investigate": "Brisk, buoyant feel at the top or sock cycling calm-to-strong → do not launch."
+        },
+        {
+         "severity": "abort",
+         "title": "Frontal passage — abrupt gusty shift",
+         "triggered_by": "NWS discussion: front 13:00–16:00; Salt Lake TAF 320° 12 G22 kt",
+         "investigate": "Don't plan this slot."
+        }
+       ],
+       "explanation": "The front brings the right direction for POM North but in the worst form: gusts near 20–24 kt at launch, post-frontal flow at 21–32 kt from Steep Mountain's rotor direction, and a chance of snow. Before the front (to ~13:00) it's still a tail wind.",
+       "sources": [
+        {
+         "label": "NWS forecast discussion (Salt Lake City)",
+         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
+        },
+        {
+         "label": "NWS hourly forecast — POM North launch",
+         "url": "https://api.weather.gov/gridpoints/SLC/99,162"
+        },
+        {
+         "label": "Airport forecasts — Salt Lake & Provo (TAF)",
+         "url": "https://aviationweather.gov/api/data/taf?ids=KSLC,KPVU&format=json"
+        },
+        {
+         "label": "Winds aloft forecast (GFS)",
+         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
+        }
+       ]
+      },
+      "d2-am": {
+       "rating": "nogo",
+       "chance": 15,
+       "confidence": "medium",
+       "headline": "Light 160° drainage from 08:00 — tail wind; only a brief on-face start",
+       "wind": {
+        "launch": {
+         "dir_deg": 160,
+         "speed_kt": [
+          5,
           6
          ],
          "gust_kt": [
           8,
-          9
+          10
          ]
         },
         "aloft": [
          {
           "level": "2,000 ft above landing",
-          "dir_deg": 342,
+          "dir_deg": 330,
           "speed_kt": [
-           4,
-           8
+           2,
+           5
           ]
          },
          {
           "level": "3,600 ft above landing",
-          "dir_deg": 338,
+          "dir_deg": 354,
           "speed_kt": [
-           13,
-           18
+           6,
+           14
           ]
          },
          {
           "level": "5,400 ft above landing",
           "dir_deg": 352,
           "speed_kt": [
-           21,
-           25
+           14,
+           22
           ]
          }
         ]
@@ -1055,116 +1067,30 @@
         {
          "rule": "Direction",
          "result": "fail",
-         "detail": "Tail wind: 160° (12:00–13:00), 180° (14:00–16:00), 150° (17:00)."
+         "detail": "0° at 07:00 (green), 160° from 08:00 — tail wind."
         },
         {
          "rule": "Speed",
          "result": "pass",
-         "detail": "4–6 kt, gusts 8–9 kt."
+         "detail": "5–6 kt G8–10 kt."
         },
         {
-         "rule": "Rotor (lee side)",
+         "rule": "Rotor / lee side",
          "result": "fail",
-         "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
+         "detail": "Lee side: wind from behind the ridge puts the launch in rotor (from 08:00)."
         },
         {
-         "rule": "Rotor (Steep Mountain, flow aloft ~290°–340°)",
-         "result": "warn",
-         "detail": "332°–344° at 13–18 kt 3,600 ft above landing: in the trigger arc, moderate strength."
+         "rule": "Rotor (Steep Mountain, flow aloft 290°–340°)",
+         "result": "pass",
+         "detail": "Flow aloft 346°–357°, just outside the band; 320°–336° only at 2–3 kt at 2,000 ft above landing."
         },
         {
-         "rule": "Diurnal pattern",
-         "result": "fail",
-         "detail": "The usual afternoon switch to 320°–360° is not forecast; the discussion expects winds from the south through Monday night."
+         "rule": "Precipitation / convection",
+         "result": "pass",
+         "detail": "0%."
         }
        ],
-       "warnings": [
-        {
-         "severity": "caution",
-         "title": "Flow aloft from 340° — Steep Mountain rotor",
-         "why": "Flow from ~290°–340° spills over Steep Mountain and leaves lee rotors along the face at launch height.",
-         "triggered_by": "GFS 332°–344° at 13–18 kt, 3,600 ft above landing",
-         "investigate": "Even if the sock comes around to 330°, a brisk, buoyant feel at the top means rotor. Don't launch."
-        }
-       ],
-       "explanation": "The afternoon switch that normally loads this side is not forecast; the launch stays at 150°–180°, which is tail wind. Above, 13–18 kt from about 340° is in the Steep Mountain rotor arc. Check POM South instead.",
-       "sources": [
-        {
-         "label": "NWS hourly forecast — POM North launch",
-         "url": "https://api.weather.gov/gridpoints/SLC/99,162"
-        },
-        {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
-        },
-        {
-         "label": "NWS forecast discussion (Salt Lake City)",
-         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
-        }
-       ]
-      },
-      "d2-am": {
-       "rating": "nogo",
-       "chance": 5,
-       "confidence": "high",
-       "headline": "Strong tail wind: 150°–170° at 11 kt gusting 17 kt",
-       "wind": {
-        "launch": {
-         "dir_deg": 160,
-         "speed_kt": 11,
-         "gust_kt": 17
-        },
-        "aloft": [
-         {
-          "level": "2,000 ft above landing",
-          "dir_deg": 185,
-          "speed_kt": [
-           8,
-           10
-          ]
-         },
-         {
-          "level": "3,600 ft above landing",
-          "dir_deg": 258,
-          "speed_kt": [
-           7,
-           13
-          ]
-         },
-         {
-          "level": "5,400 ft above landing",
-          "dir_deg": 288,
-          "speed_kt": [
-           19,
-           23
-          ]
-         }
-        ]
-       },
-       "checks": [
-        {
-         "rule": "Direction",
-         "result": "fail",
-         "detail": "Tail wind, 150°–170°."
-        },
-        {
-         "rule": "Speed",
-         "result": "warn",
-         "detail": "11 kt g17: orange."
-        },
-        {
-         "rule": "Rotor (lee side)",
-         "result": "fail",
-         "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
-        },
-        {
-         "rule": "Rotor (Steep Mountain, flow aloft ~290°–340°)",
-         "result": "warn",
-         "detail": "286°–291° at 19–24 kt 5,400 ft above landing, edging into the arc ahead of the front."
-        }
-       ],
-       "warnings": [],
-       "explanation": "A breezy pre-frontal morning with 150°–170° at 11 kt gusting 17 kt, straight over the back of the launch. It is not flyable from this side.",
+       "explanation": "Normal morning pattern under a light post-frontal gradient: the launch forecast goes from a light 0° before sunrise to 160° drainage from 08:00, a light tail wind for the north side. Flow from ~350° stays aloft, so a calm or on-face start right after sunrise is possible but not forecast.",
        "sources": [
         {
          "label": "NWS hourly forecast — POM North launch",
@@ -1178,44 +1104,44 @@
       },
       "d2-pm": {
        "rating": "nogo",
-       "chance": 5,
+       "chance": 20,
        "confidence": "medium",
-       "headline": "Cold front: 340° on the face but strong 300° flow aloft (Steep Mountain rotor), gusts to 22 kt, snow",
+       "headline": "No afternoon switch forecast — light 140°–180° tail wind",
        "wind": {
         "launch": {
-         "dir_deg": 340,
+         "dir_deg": 180,
          "speed_kt": [
-          9,
-          14
+          3,
+          6
          ],
          "gust_kt": [
-          16,
-          22
+          6,
+          10
          ]
         },
         "aloft": [
          {
-          "level": "1,900 ft above landing",
-          "dir_deg": 320,
+          "level": "2,000 ft above landing",
+          "dir_deg": 295,
           "speed_kt": [
-           6,
-           18
+           1,
+           2
           ]
          },
          {
           "level": "3,600 ft above landing",
-          "dir_deg": 306,
+          "dir_deg": 341,
           "speed_kt": [
-           14,
-           20
+           5,
+           6
           ]
          },
          {
           "level": "5,400 ft above landing",
-          "dir_deg": 298,
+          "dir_deg": 353,
           "speed_kt": [
-           23,
-           26
+           8,
+           12
           ]
          }
         ]
@@ -1223,46 +1149,40 @@
        "checks": [
         {
          "rule": "Direction",
-         "result": "pass",
-         "detail": "170° (tail) at 12:00–13:00, then 340° (green) from 14:00 behind the front."
+         "result": "fail",
+         "detail": "Tail wind: 160° 12:00–13:00, 180° 14:00–16:00, 140° at 17:00."
         },
         {
          "rule": "Speed",
-         "result": "fail",
-         "detail": "9 kt g16 at 14:00–16:00 (orange), 14 kt g22 from 17:00 (red)."
+         "result": "pass",
+         "detail": "3–6 kt G6–10 kt."
         },
         {
-         "rule": "Rotor (Steep Mountain, flow aloft ~290°–340°)",
+         "rule": "Rotor / lee side",
          "result": "fail",
-         "detail": "296°–321° at 15–20 kt 3,600 ft above landing and 23–26 kt at 5,400 ft: strong flow in the trigger arc."
+         "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
         },
         {
-         "rule": "Rotor (lee side)",
-         "result": "fail",
-         "detail": "Lee side: wind from behind the ridge puts the launch in rotor at 12:00–13:00 (170°)."
+         "rule": "Rotor (Steep Mountain, flow aloft 290°–340°)",
+         "result": "pass",
+         "detail": "Flow aloft 5–12 kt — not strong."
         },
         {
-         "rule": "Front / precipitation",
-         "result": "fail",
-         "detail": "Frontal passage; precip 22–34%, thunder 2%."
+         "rule": "Diurnal pattern",
+         "result": "warn",
+         "detail": "Forecast departs from the usual afternoon switch to 320°–360°; aloft is ~340° at 5–6 kt, so the switch may still happen."
         }
        ],
        "warnings": [
         {
-         "severity": "abort",
-         "title": "Strong post-frontal flow from ~300° — Steep Mountain rotor",
-         "why": "Post-frontal flow from 300°–330° crosses Steep Mountain and drops rotors onto the face at launch height.",
-         "triggered_by": "GFS 296°–321° at 15–26 kt, 3,600–5,400 ft above landing",
-         "investigate": "Do not launch. A brisk, buoyant top with gusty cycling confirms it."
-        },
-        {
-         "severity": "caution",
-         "title": "Frontal gusts and snow",
-         "triggered_by": "NWS launch forecast 340° 14 kt g22 kt from 17:00; precip 34%",
-         "investigate": "Watch for a sharp gust and shift at Salt Lake airport as the front arrives."
+         "severity": "info",
+         "title": "Afternoon switch not forecast",
+         "why": "Pilots expect flow from ~340° on the north side by afternoon; with this weak gradient the grid keeps a light 160°–180° drainage instead.",
+         "triggered_by": "Launch forecast 160°–180° at 3–6 kt 12:00–17:00 (NWS hourly)",
+         "investigate": "Salt Lake airport and the Point of the Mountain station: if they show 300°–360°, the switch has arrived and the slot may work late."
         }
        ],
-       "explanation": "Behind the front the wind lines up with this face, but it arrives with gusts to 22 kt, snow showers, and strong flow from about 300° aloft. That flow is the Steep Mountain rotor trigger the area file warns about after fronts. No-go.",
+       "explanation": "With almost no gradient the launch forecast keeps light flow from 160°–180° all afternoon — a light tail wind for POM North — instead of the usual afternoon switch. If the switch does come (flow aloft is ~340°), late afternoon would be near calm and flyable, hence the 20%.",
        "sources": [
         {
          "label": "NWS hourly forecast — POM North launch",
@@ -1271,52 +1191,49 @@
         {
          "label": "Winds aloft forecast (GFS)",
          "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
-        },
-        {
-         "label": "NWS forecast discussion (Salt Lake City)",
-         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
         }
        ]
       },
       "d3-am": {
-       "rating": "nogo",
-       "chance": 10,
+       "rating": "marginal",
+       "chance": 40,
        "confidence": "medium",
-       "headline": "Light but wrong: 90° (crosswind) then 140°–160° (tail)",
+       "headline": "Tail-wind drainage until ~11:00, then light 340° at 4 G6 kt — short late-morning window",
+       "window": "11:00–12:00",
        "wind": {
         "launch": {
-         "dir_deg": 140,
+         "dir_deg": 340,
          "speed_kt": [
-          5,
+          4,
           6
          ],
          "gust_kt": [
-          8,
+          6,
           10
          ]
         },
         "aloft": [
          {
-          "level": "2,000 ft above landing",
-          "dir_deg": 160,
-          "speed_kt": [
-           1,
-           2
-          ]
-         },
-         {
-          "level": "3,600 ft above landing",
-          "dir_deg": 310,
+          "level": "1,900 ft above landing",
+          "dir_deg": 324,
           "speed_kt": [
            3,
            5
           ]
          },
          {
-          "level": "5,400 ft above landing",
-          "dir_deg": 325,
+          "level": "3,600 ft above landing",
+          "dir_deg": 307,
           "speed_kt": [
-           8,
+           6,
+           8
+          ]
+         },
+         {
+          "level": "5,400 ft above landing",
+          "dir_deg": 290,
+          "speed_kt": [
+           12,
            14
           ]
          }
@@ -1325,32 +1242,45 @@
        "checks": [
         {
          "rule": "Direction",
-         "result": "fail",
-         "detail": "90° at 07:00, 140° at 08:00–10:00, 160° at 11:00–12:00: outside the rose."
+         "result": "warn",
+         "detail": "140° (tail) 07:00–10:00; 340° (green) from 11:00."
         },
         {
          "rule": "Speed",
          "result": "pass",
-         "detail": "5–6 kt, gusts 8–10 kt."
+         "detail": "6–9 kt G10–13 kt early, 4 kt G6 kt from 11:00."
         },
         {
-         "rule": "Rotor (crosswind ~60°–120°)",
-         "result": "fail",
-         "detail": "90° at 07:00: ground turbulence in the lee of the launch fingers."
+         "rule": "Rotor / lee side",
+         "result": "warn",
+         "detail": "Lee side until the switch: wind from behind the ridge puts the launch in rotor before ~11:00."
         },
         {
-         "rule": "Rotor (lee side)",
-         "result": "fail",
-         "detail": "Lee side: wind from behind the ridge puts the launch in rotor (140°–160° from 08:00)."
+         "rule": "Rotor (Steep Mountain, flow aloft 290°–340°)",
+         "result": "warn",
+         "detail": "290°–325° aloft from 11:00 — 3–8 kt up to 3,600 ft, 12–14 kt at 5,400 ft above landing; 37 kt only ~9,300 ft above landing. Moderate, in the trigger direction."
         },
         {
-         "rule": "Rotor (Steep Mountain, flow aloft ~290°–340°)",
+         "rule": "Mixing down",
          "result": "pass",
-         "detail": "Only 3–5 kt from ~310° at 3,600 ft above landing."
+         "detail": "Under 20 kt below 5,500 ft above landing."
+        },
+        {
+         "rule": "Precipitation / convection",
+         "result": "pass",
+         "detail": "0–2%."
         }
        ],
-       "warnings": [],
-       "explanation": "The air is calm behind the front, but the forecast has drainage from 90° and then 140°–160°, which is crosswind and then tail on this face. The light speeds don't change the direction problem.",
+       "warnings": [
+        {
+         "severity": "caution",
+         "title": "Flow aloft from ~290°–320° — Steep Mountain rotor direction",
+         "why": "Flow from this direction crosses Steep Mountain before reaching the north side; light now, but it strengthens with height.",
+         "triggered_by": "GFS 290°–307° at 6–14 kt, 3,600–5,400 ft above landing, 11:00–12:00",
+         "investigate": "Sock cycling calm → strong more than once in 5 min, or a brisk buoyant feel at the top → do not launch."
+        }
+       ],
+       "explanation": "The usual morning drainage (a tail wind here) is forecast until about 11:00, when a light 340° takes over — the switch arrives early under Thursday's grazing trough. That leaves a short, near-calm window before noon, with moderate flow from Steep Mountain's rotor direction above as the thing to watch.",
        "sources": [
         {
          "label": "NWS hourly forecast — POM North launch",
@@ -1363,15 +1293,16 @@
        ]
       },
       "d3-pm": {
-       "rating": "nogo",
-       "chance": 15,
+       "rating": "marginal",
+       "chance": 60,
        "confidence": "medium",
-       "headline": "No afternoon switch: light 150°–170° tail wind",
+       "headline": "On-face 340° at 4–5 G6–10 kt — good at launch, but 300°–315° flow aloft at 14–16 kt",
+       "window": "14:00–16:30",
        "wind": {
         "launch": {
-         "dir_deg": 170,
+         "dir_deg": 340,
          "speed_kt": [
-          3,
+          4,
           6
          ],
          "gust_kt": [
@@ -1382,26 +1313,26 @@
         "aloft": [
          {
           "level": "1,900 ft above landing",
-          "dir_deg": 170,
+          "dir_deg": 338,
           "speed_kt": [
-           1,
-           2
+           4,
+           6
           ]
          },
          {
           "level": "3,600 ft above landing",
-          "dir_deg": 260,
+          "dir_deg": 325,
           "speed_kt": [
-           1,
-           3
+           7,
+           8
           ]
          },
          {
           "level": "5,400 ft above landing",
-          "dir_deg": 305,
+          "dir_deg": 308,
           "speed_kt": [
-           7,
-           8
+           14,
+           16
           ]
          }
         ]
@@ -1409,33 +1340,55 @@
        "checks": [
         {
          "rule": "Direction",
-         "result": "fail",
-         "detail": "Tail wind: 160° (12:00–13:00), 170° (14:00–16:00), 150° (17:00)."
+         "result": "pass",
+         "detail": "340°–350° (green)."
         },
         {
          "rule": "Speed",
          "result": "pass",
-         "detail": "3–6 kt, gusts 6–10 kt."
+         "detail": "4–6 kt G6–10 kt (green)."
         },
         {
-         "rule": "Rotor (lee side)",
-         "result": "fail",
-         "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
+         "rule": "Rotor (Steep Mountain, flow aloft 290°–340°)",
+         "result": "warn",
+         "detail": "299°–314° at 14–16 kt 5,400 ft above landing; 319°–339° at 7–8 kt 3,600 ft; 38–44 kt from 291°–311° ~9,300 ft above landing."
         },
         {
-         "rule": "Rotor (Steep Mountain, flow aloft ~290°–340°)",
+         "rule": "Rotor (crosswind 60°–120°)",
          "result": "pass",
-         "detail": "7–8 kt at most aloft."
+         "detail": "No flow from 60°–120°."
         },
         {
-         "rule": "Diurnal pattern",
-         "result": "fail",
-         "detail": "Afternoon switch to 320°–360° not forecast."
+         "rule": "Mixing down",
+         "result": "pass",
+         "detail": "Under 20 kt below 5,500 ft above landing; mixing height ~1,800 ft."
+        },
+        {
+         "rule": "Thermal turbulence",
+         "result": "pass",
+         "detail": "December, light wind, weak heating."
+        },
+        {
+         "rule": "Precipitation / convection",
+         "result": "pass",
+         "detail": "2–5%."
         }
        ],
-       "warnings": [],
-       "explanation": "A calm, clear afternoon, but the forecast keeps 150°–170° through sunset with no switch to this face. If the sock does come around to 320°–360° late in the day, conditions aloft would allow it, so check on site; as forecast, it is no-go.",
+       "warnings": [
+        {
+         "severity": "caution",
+         "title": "Flow aloft from ~300°–315° — Steep Mountain rotor direction",
+         "why": "Flow from this direction crosses Steep Mountain and can break into rotor at launch height on the north face; stronger flow higher up can be mixed down in gusts.",
+         "triggered_by": "GFS 299°–314° at 14–16 kt 5,400 ft above landing and 38–44 kt ~9,300 ft above landing, 12:00–17:00",
+         "investigate": "Sock cycling calm → strong more than once in 5 min, or a brisk buoyant feel at the top → do not launch."
+        }
+       ],
+       "explanation": "Thursday afternoon follows the normal pattern: light 340°–350° on the north face at 4–6 kt, ideal by itself. The catch is the grazing trough's flow aloft from 300°–315° — moderate at 5,400 ft above landing and strong higher up — which is Steep Mountain's rotor direction. If flow aloft comes in weaker than forecast it's a go; stronger, and it's a no-go.",
        "sources": [
+        {
+         "label": "NWS forecast discussion (Salt Lake City)",
+         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
+        },
         {
          "label": "NWS hourly forecast — POM North launch",
          "url": "https://api.weather.gov/gridpoints/SLC/99,162"
@@ -1463,291 +1416,121 @@
      "links": [],
      "cells": {
       "d1-am": {
-       "rating": "marginal",
-       "chance": 35,
-       "confidence": "low",
-       "headline": "Tail 120°–140° until about 11:00, then 0° at 4 kt gusting 8 kt; light snow ending",
-       "window": "11:00–12:00",
-       "wind": {
-        "launch": {
-         "dir_deg": 0,
-         "speed_kt": 4,
-         "gust_kt": 8
-        },
-        "aloft": [
-         {
-          "level": "1,800 ft above landing",
-          "dir_deg": 345,
-          "speed_kt": [
-           6,
-           8
-          ]
-         },
-         {
-          "level": "3,400 ft above landing",
-          "dir_deg": 346,
-          "speed_kt": [
-           18,
-           20
-          ]
-         },
-         {
-          "level": "5,200 ft above landing",
-          "dir_deg": 348,
-          "speed_kt": [
-           26,
-           28
-          ]
-         }
-        ]
-       },
-       "checks": [
-        {
-         "rule": "Direction",
-         "result": "warn",
-         "detail": "120° (07:00) and 140° (08:00–10:00) are tail; 0° at 11:00–12:00 is the yellow/orange edge."
-        },
-        {
-         "rule": "Speed (Cherry bands: green ≤ 5, yellow ≤ 10, orange ≤ 15 kt)",
-         "result": "pass",
-         "detail": "4 kt g8: yellow."
-        },
-        {
-         "rule": "Rotor (flow aloft 160°–220°, ~2,000–4,000 ft above landing)",
-         "result": "pass",
-         "detail": "Aloft is 341°–351° at 1,800–3,400 ft above landing."
-        },
-        {
-         "rule": "Rotor (lee side)",
-         "result": "fail",
-         "detail": "Lee side: wind from behind the ridge puts the launch in rotor while the launch wind is 120°–140° (until ~10:00)."
-        },
-        {
-         "rule": "Mixing down",
-         "result": "warn",
-         "detail": "18–20 kt from 346° at 3,400 ft above landing. Mixed down, it would exceed Cherry's 15 kt limit; mixing height 822–1,308 ft."
-        },
-        {
-         "rule": "Precipitation / visibility",
-         "result": "warn",
-         "detail": "Light snow tapering, precip 10–12%, sky 74–80%; mountain obscuration possible."
-        }
-       ],
-       "warnings": [
-        {
-         "severity": "caution",
-         "title": "Stronger flow from 345° just above",
-         "why": "Cherry tolerates very little wind. The 18–20 kt layer from 345° is only ~2,000 ft above the launch and would take it out of limits if it mixed down.",
-         "triggered_by": "GFS 346° at 18–20 kt, 3,400 ft above landing",
-         "investigate": "Any gustiness or irregular lift/sink on the approach → don't launch."
-        }
-       ],
-       "explanation": "Forecast wind at Cherry is light but shifts around: 120°–140° (tail) through mid-morning, then 0° at 4 kt g8 from 11:00. That late-morning hour is the only on-face window. There is no 160°–220° rotor trigger aloft, but a 345° layer at 18–20 kt sits close above. The launch forecast's swings and the tapering snow make confidence low.",
-       "sources": [
-        {
-         "label": "NWS hourly forecast — Cherry launch",
-         "url": "https://api.weather.gov/gridpoints/SLC/101,164"
-        },
-        {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
-        },
-        {
-         "label": "NWS forecast discussion (Salt Lake City)",
-         "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
-        }
-       ]
-      },
-      "d1-pm": {
        "rating": "nogo",
-       "chance": 25,
-       "confidence": "low",
-       "headline": "0° only at 12:00–13:00, then 270° (outside the rose) and 120° by sunset",
-       "window": "12:00–13:00",
-       "wind": {
-        "launch": {
-         "dir_deg": 270,
-         "speed_kt": 4,
-         "gust_kt": 8
-        },
-        "aloft": [
-         {
-          "level": "1,800 ft above landing",
-          "dir_deg": 342,
-          "speed_kt": [
-           4,
-           8
-          ]
-         },
-         {
-          "level": "3,400 ft above landing",
-          "dir_deg": 338,
-          "speed_kt": [
-           13,
-           18
-          ]
-         },
-         {
-          "level": "5,200 ft above landing",
-          "dir_deg": 352,
-          "speed_kt": [
-           21,
-           25
-          ]
-         }
-        ]
-       },
-       "checks": [
-        {
-         "rule": "Direction",
-         "result": "fail",
-         "detail": "0° at 12:00–13:00 (yellow/orange edge); 270° at 14:00–16:00, outside every band (red starts at 280°); 120° at 17:00 (tail)."
-        },
-        {
-         "rule": "Speed (Cherry bands)",
-         "result": "pass",
-         "detail": "4 kt g8: yellow."
-        },
-        {
-         "rule": "Rotor (flow aloft 160°–220°)",
-         "result": "pass",
-         "detail": "Aloft 332°–344° at 1,800–3,400 ft above landing."
-        },
-        {
-         "rule": "Rotor (lee side)",
-         "result": "warn",
-         "detail": "120° at 17:00 is from behind the ridge."
-        },
-        {
-         "rule": "Precipitation",
-         "result": "pass",
-         "detail": "Precip 4–15%, snow ending."
-        }
-       ],
-       "warnings": [],
-       "explanation": "Only the first hour has the wind on the face; most of the afternoon is forecast from 270°, too far cross for this spur, and it turns to 120° (tail) toward sunset. If the sock holds 300°–345° and calm on site, it could work, but the forecast doesn't support it.",
-       "sources": [
-        {
-         "label": "NWS hourly forecast — Cherry launch",
-         "url": "https://api.weather.gov/gridpoints/SLC/101,164"
-        },
-        {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
-        }
-       ]
-      },
-      "d2-am": {
-       "rating": "nogo",
-       "chance": 5,
+       "chance": 2,
        "confidence": "high",
-       "headline": "Tail wind 150°–170° at 12–13 kt gusting 18–19 kt, plus 180° flow aloft — rotor",
+       "headline": "Tail wind from 140° at 14 G20 kt and rotor-direction flow aloft",
        "wind": {
         "launch": {
-         "dir_deg": 150,
+         "dir_deg": 140,
          "speed_kt": [
-          12,
-          13
+          13,
+          14
          ],
          "gust_kt": [
           18,
-          19
-         ]
-        },
-        "aloft": [
-         {
-          "level": "1,800 ft above landing",
-          "dir_deg": 185,
-          "speed_kt": [
-           8,
-           10
-          ]
-         },
-         {
-          "level": "3,400 ft above landing",
-          "dir_deg": 258,
-          "speed_kt": [
-           7,
-           13
-          ]
-         },
-         {
-          "level": "5,200 ft above landing",
-          "dir_deg": 288,
-          "speed_kt": [
-           19,
-           23
-          ]
-         }
-        ]
-       },
-       "checks": [
-        {
-         "rule": "Direction",
-         "result": "fail",
-         "detail": "Tail wind, 150°–170°."
-        },
-        {
-         "rule": "Speed (Cherry bands)",
-         "result": "fail",
-         "detail": "12–13 kt g18–19: above the 15 kt limit (red)."
-        },
-        {
-         "rule": "Rotor (flow aloft 160°–220°, ~2,000–4,000 ft above landing)",
-         "result": "fail",
-         "detail": "177°–191° at 8–10 kt 1,800 ft above landing: trigger met."
-        },
-        {
-         "rule": "Rotor (lee side)",
-         "result": "fail",
-         "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
-        }
-       ],
-       "warnings": [
-        {
-         "severity": "abort",
-         "title": "Flow aloft from 180° — Cherry in rotor",
-         "why": "Flow from 160°–220° crosses the ridge behind the launch, leaving the site in rotor.",
-         "triggered_by": "GFS 177°–191° at 8–10 kt, 1,800 ft above landing",
-         "investigate": "Do not launch."
-        }
-       ],
-       "explanation": "Pre-frontal 150°–170° wind at 12–13 kt gusting 18–19 kt hits the back of the launch, well past Cherry's limits. The 160°–220° rotor trigger is also met aloft.",
-       "sources": [
-        {
-         "label": "NWS hourly forecast — Cherry launch",
-         "url": "https://api.weather.gov/gridpoints/SLC/101,164"
-        },
-        {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
-        }
-       ]
-      },
-      "d2-pm": {
-       "rating": "nogo",
-       "chance": 5,
-       "confidence": "high",
-       "headline": "Cold front: 320°–330° on the face but 9–17 kt gusting 16–25 kt, snow",
-       "wind": {
-        "launch": {
-         "dir_deg": 320,
-         "speed_kt": [
-          9,
-          17
-         ],
-         "gust_kt": [
-          16,
-          25
+          20
          ]
         },
         "aloft": [
          {
           "level": "1,700 ft above landing",
-          "dir_deg": 320,
+          "dir_deg": 182,
           "speed_kt": [
-           6,
-           18
+           8,
+           12
+          ]
+         },
+         {
+          "level": "3,400 ft above landing",
+          "dir_deg": 240,
+          "speed_kt": [
+           4,
+           12
+          ]
+         },
+         {
+          "level": "5,200 ft above landing",
+          "dir_deg": 280,
+          "speed_kt": [
+           15,
+           22
+          ]
+         }
+        ]
+       },
+       "checks": [
+        {
+         "rule": "Direction",
+         "result": "fail",
+         "detail": "Tail wind, 140°."
+        },
+        {
+         "rule": "Speed",
+         "result": "fail",
+         "detail": "13–14 kt G18–20 kt — above Cherry's 15 kt limit."
+        },
+        {
+         "rule": "Rotor (flow aloft 160°–220°)",
+         "result": "fail",
+         "detail": "177°–188° at 8–12 kt 1,700 ft above landing; 231°–265° at 3,400 ft."
+        },
+        {
+         "rule": "Rotor / lee side",
+         "result": "fail",
+         "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
+        },
+        {
+         "rule": "Precipitation / convection",
+         "result": "pass",
+         "detail": "2–4%."
+        }
+       ],
+       "warnings": [
+        {
+         "severity": "abort",
+         "title": "Flow aloft from ~180° — Cherry in rotor",
+         "why": "Flow from 160°–220° crosses the ridge behind the launch and leaves the site in its rotor.",
+         "triggered_by": "GFS 177°–188° at 8–12 kt, 1,700 ft above landing, 08:00–12:00",
+         "investigate": "Don't launch."
+        }
+       ],
+       "explanation": "Strong pre-frontal drainage from behind the launch at well over Cherry's low wind limit, with flow aloft from the rotor direction. Not flyable.",
+       "sources": [
+        {
+         "label": "NWS hourly forecast — Cherry launch",
+         "url": "https://api.weather.gov/gridpoints/SLC/101,164"
+        },
+        {
+         "label": "Winds aloft forecast (GFS)",
+         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
+        }
+       ]
+      },
+      "d1-pm": {
+       "rating": "nogo",
+       "chance": 1,
+       "confidence": "high",
+       "headline": "Cold front — 13 G20 kt rising to 19 G28 kt, snow possible",
+       "wind": {
+        "launch": {
+         "dir_deg": 340,
+         "speed_kt": [
+          13,
+          19
+         ],
+         "gust_kt": [
+          20,
+          28
+         ]
+        },
+        "aloft": [
+         {
+          "level": "1,700 ft above landing",
+          "dir_deg": 311,
+          "speed_kt": [
+           9,
+           27
           ]
          },
          {
@@ -1755,15 +1538,15 @@
           "dir_deg": 306,
           "speed_kt": [
            14,
-           20
+           28
           ]
          },
          {
           "level": "5,200 ft above landing",
-          "dir_deg": 298,
+          "dir_deg": 297,
           "speed_kt": [
            23,
-           26
+           32
           ]
          }
         ]
@@ -1771,54 +1554,55 @@
        "checks": [
         {
          "rule": "Direction",
-         "result": "pass",
-         "detail": "170° (tail) at 12:00–13:00, then 320°–330° (green) after the front."
+         "result": "warn",
+         "detail": "150° (tail) to 13:00, 340° (green) 14:00–16:00, 0° (orange) at 17:00."
         },
         {
-         "rule": "Speed (Cherry bands)",
+         "rule": "Speed",
          "result": "fail",
-         "detail": "9 kt g16 at 14:00–16:00, 16–17 kt g23–25 from 17:00: red."
+         "detail": "13 kt G20 kt, 19 kt G28 kt from 17:00 — far above the 15 kt limit."
         },
         {
          "rule": "Rotor (flow aloft 160°–220°)",
-         "result": "pass",
-         "detail": "Aloft 206°–233° briefly at 12:00–13:00 (6–8 kt), then 278°–331°."
+         "result": "fail",
+         "detail": "188°–203° at 11–12 kt 1,700 ft above landing until 14:00."
         },
         {
-         "rule": "Front / precipitation",
+         "rule": "Precipitation / convection",
          "result": "fail",
-         "detail": "Precip 30–39%, thunder 2%."
+         "detail": "Snow 26–36% from 14:00."
+        },
+        {
+         "rule": "Frontal gusts",
+         "result": "fail",
+         "detail": "Terrain gusts forecast 60–75 mph (~52–65 kt) behind the front."
         }
        ],
        "warnings": [
         {
          "severity": "abort",
-         "title": "Frontal gusts far beyond Cherry's limit",
-         "triggered_by": "NWS launch forecast 320° 16 kt g23 kt from 17:00",
-         "investigate": "Do not launch."
+         "title": "Frontal passage — strong gusty wind in the terrain",
+         "triggered_by": "NWS discussion: front 13:00–16:00, terrain gusts 60–75 mph (~52–65 kt); launch forecast 19 G28 kt at 17:00",
+         "investigate": "Don't plan this slot."
         }
        ],
-       "explanation": "The front brings wind onto Cherry's face, but at 9–17 kt with gusts of 16–25 kt and snow showers, far beyond what this low-wind site tolerates.",
+       "explanation": "Rotor-direction flow aloft before the front, then post-frontal wind far beyond Cherry's limits and possible snow. Not flyable.",
        "sources": [
-        {
-         "label": "NWS hourly forecast — Cherry launch",
-         "url": "https://api.weather.gov/gridpoints/SLC/101,164"
-        },
-        {
-         "label": "Winds aloft forecast (GFS)",
-         "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless"
-        },
         {
          "label": "NWS forecast discussion (Salt Lake City)",
          "url": "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=AFD"
+        },
+        {
+         "label": "NWS hourly forecast — Cherry launch",
+         "url": "https://api.weather.gov/gridpoints/SLC/101,164"
         }
        ]
       },
-      "d3-am": {
+      "d2-am": {
        "rating": "nogo",
-       "chance": 15,
+       "chance": 10,
        "confidence": "medium",
-       "headline": "Calm but from behind: 90°–170° at 4–5 kt",
+       "headline": "Light 120°–170° — tail wind on a launch that needs calm",
        "wind": {
         "launch": {
          "dir_deg": 120,
@@ -1834,26 +1618,26 @@
         "aloft": [
          {
           "level": "1,800 ft above landing",
-          "dir_deg": 160,
+          "dir_deg": 330,
           "speed_kt": [
-           1,
-           2
-          ]
-         },
-         {
-          "level": "3,400 ft above landing",
-          "dir_deg": 310,
-          "speed_kt": [
-           3,
+           2,
            5
           ]
          },
          {
-          "level": "5,200 ft above landing",
-          "dir_deg": 325,
+          "level": "3,500 ft above landing",
+          "dir_deg": 354,
           "speed_kt": [
-           8,
+           6,
            14
+          ]
+         },
+         {
+          "level": "5,300 ft above landing",
+          "dir_deg": 352,
+          "speed_kt": [
+           14,
+           22
           ]
          }
         ]
@@ -1862,26 +1646,193 @@
         {
          "rule": "Direction",
          "result": "fail",
-         "detail": "90° (07:00), 120° (08:00–10:00), 170° (11:00–12:00): outside the rose."
+         "detail": "20° at 07:00 (red), 120° 08:00–10:00 and 170° 11:00–12:00 — tail."
         },
         {
-         "rule": "Speed (Cherry bands)",
+         "rule": "Speed",
          "result": "pass",
-         "detail": "4–5 kt g7–8: yellow."
+         "detail": "4–5 kt G7–8 kt (green/yellow)."
         },
         {
          "rule": "Rotor (flow aloft 160°–220°)",
          "result": "pass",
-         "detail": "159°–187° at 1,800 ft above landing from 10:00, but only 1–2 kt."
+         "detail": "Flow at 1,800–3,500 ft above landing from 320°–357°."
         },
         {
-         "rule": "Rotor (lee side)",
+         "rule": "Rotor / lee side",
          "result": "fail",
          "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
         }
        ],
-       "warnings": [],
-       "explanation": "Very light, stable air after the front, but the launch forecast has drainage from 90°–170°, from behind the spur, all morning. If the sock is truly calm on site it may be flyable, but the forecast doesn't support it.",
+       "explanation": "Light wind, but from behind the launch all morning per the grid forecast. Flow aloft is from ~350°, so on-site conditions may be closer to calm — but nothing on-face is forecast.",
+       "sources": [
+        {
+         "label": "NWS hourly forecast — Cherry launch",
+         "url": "https://api.weather.gov/gridpoints/SLC/101,164"
+        }
+       ]
+      },
+      "d2-pm": {
+       "rating": "nogo",
+       "chance": 15,
+       "confidence": "medium",
+       "headline": "Near calm but from 170°–200° — light tail wind",
+       "wind": {
+        "launch": {
+         "dir_deg": 200,
+         "speed_kt": [
+          3,
+          4
+         ],
+         "gust_kt": [
+          6,
+          8
+         ]
+        },
+        "aloft": [
+         {
+          "level": "1,800 ft above landing",
+          "dir_deg": 295,
+          "speed_kt": [
+           1,
+           2
+          ]
+         },
+         {
+          "level": "3,500 ft above landing",
+          "dir_deg": 341,
+          "speed_kt": [
+           5,
+           6
+          ]
+         },
+         {
+          "level": "5,300 ft above landing",
+          "dir_deg": 353,
+          "speed_kt": [
+           8,
+           12
+          ]
+         }
+        ]
+       },
+       "checks": [
+        {
+         "rule": "Direction",
+         "result": "fail",
+         "detail": "170° 12:00–13:00, 200° 14:00–16:00, 120° at 17:00 — tail."
+        },
+        {
+         "rule": "Speed",
+         "result": "pass",
+         "detail": "3–4 kt G6–8 kt (green/yellow)."
+        },
+        {
+         "rule": "Rotor (flow aloft 160°–220°)",
+         "result": "pass",
+         "detail": "Only 208° at 1 kt at 12:00 — not meaningful."
+        },
+        {
+         "rule": "Rotor / lee side",
+         "result": "fail",
+         "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
+        },
+        {
+         "rule": "Diurnal pattern",
+         "result": "warn",
+         "detail": "No afternoon switch to 320°–360° in the grid; flow aloft is ~340°."
+        }
+       ],
+       "explanation": "Almost no wind, but what there is comes from behind the launch, and the usual afternoon switch is not forecast. If the switch does arrive, Cherry could be calm and flyable — check the sock.",
+       "sources": [
+        {
+         "label": "NWS hourly forecast — Cherry launch",
+         "url": "https://api.weather.gov/gridpoints/SLC/101,164"
+        }
+       ]
+      },
+      "d3-am": {
+       "rating": "marginal",
+       "chance": 40,
+       "confidence": "low",
+       "headline": "Tail-wind drainage until ~11:00, then calm from 320° — short late-morning window",
+       "window": "11:00–12:00",
+       "wind": {
+        "launch": {
+         "dir_deg": 320,
+         "speed_kt": [
+          0,
+          6
+         ],
+         "gust_kt": [
+          4,
+          10
+         ]
+        },
+        "aloft": [
+         {
+          "level": "1,700 ft above landing",
+          "dir_deg": 324,
+          "speed_kt": [
+           3,
+           5
+          ]
+         },
+         {
+          "level": "3,400 ft above landing",
+          "dir_deg": 307,
+          "speed_kt": [
+           6,
+           8
+          ]
+         },
+         {
+          "level": "5,200 ft above landing",
+          "dir_deg": 290,
+          "speed_kt": [
+           12,
+           14
+          ]
+         }
+        ]
+       },
+       "checks": [
+        {
+         "rule": "Direction",
+         "result": "warn",
+         "detail": "130°–140° (tail) 07:00–10:00; 320° (green) from 11:00."
+        },
+        {
+         "rule": "Speed",
+         "result": "pass",
+         "detail": "6–10 kt G10–14 kt early (too strong for a tail); 0 kt G4 kt from 11:00 (green)."
+        },
+        {
+         "rule": "Rotor (flow aloft 160°–220°)",
+         "result": "pass",
+         "detail": "No flow from 160°–220° at 1,700–3,400 ft above landing (235° at 5 kt at 07:00, then 285°–321°)."
+        },
+        {
+         "rule": "Rotor / lee side",
+         "result": "warn",
+         "detail": "Lee side until the switch: wind from behind the ridge puts the launch in rotor before ~11:00."
+        },
+        {
+         "rule": "Precipitation / convection",
+         "result": "pass",
+         "detail": "0–2%."
+        }
+       ],
+       "warnings": [
+        {
+         "severity": "info",
+         "title": "Timing of the switch decides the slot",
+         "why": "Cherry needs calm; before the switch the drainage blows from behind the launch.",
+         "triggered_by": "Launch forecast 130° 6 G10 kt until 10:00, 320° 0 G4 kt from 11:00 (NWS hourly)",
+         "investigate": "Sock on launch and the trend at Point of the Mountain station before walking up."
+        }
+       ],
+       "explanation": "Morning drainage blows from behind the launch until about 11:00; then the grid forecast goes calm from 320°. That leaves a short window before noon. Low confidence: Cherry sits higher, changes faster than POM, and its face direction is still uncertain.",
        "sources": [
         {
          "label": "NWS hourly forecast — Cherry launch",
@@ -1894,45 +1845,46 @@
        ]
       },
       "d3-pm": {
-       "rating": "nogo",
-       "chance": 15,
-       "confidence": "medium",
-       "headline": "Calm but from behind: 130°–190° at 3–4 kt",
+       "rating": "marginal",
+       "chance": 55,
+       "confidence": "low",
+       "headline": "Calm from 320° early, building to 330° 5 G9 kt — fly early in the slot",
+       "window": "12:00–14:00",
        "wind": {
         "launch": {
-         "dir_deg": 190,
+         "dir_deg": 330,
          "speed_kt": [
-          3,
-          4
+          0,
+          5
          ],
          "gust_kt": [
-          6,
-          7
+          4,
+          10
          ]
         },
         "aloft": [
          {
           "level": "1,700 ft above landing",
-          "dir_deg": 170,
+          "dir_deg": 338,
           "speed_kt": [
-           1,
-           2
+           4,
+           6
           ]
          },
          {
           "level": "3,400 ft above landing",
-          "dir_deg": 260,
+          "dir_deg": 325,
           "speed_kt": [
-           1,
-           3
+           7,
+           8
           ]
          },
          {
           "level": "5,200 ft above landing",
-          "dir_deg": 305,
+          "dir_deg": 308,
           "speed_kt": [
-           7,
-           8
+           14,
+           16
           ]
          }
         ]
@@ -1940,27 +1892,40 @@
        "checks": [
         {
          "rule": "Direction",
-         "result": "fail",
-         "detail": "170° (12:00–13:00), 190° (14:00–16:00), 130° (17:00): tail."
+         "result": "pass",
+         "detail": "320°–330° (green) to 16:00; 350° (yellow) at 17:00."
         },
         {
-         "rule": "Speed (Cherry bands)",
+         "rule": "Speed",
          "result": "pass",
-         "detail": "3–4 kt g6–7: yellow."
+         "detail": "0 kt G4 kt 12:00–13:00 (green); 5 kt G9–10 kt from 14:00 (yellow, Cherry limit 15 kt)."
         },
         {
          "rule": "Rotor (flow aloft 160°–220°)",
-         "result": "warn",
-         "detail": "169°–187° at 1,700–1,800 ft above landing, but only 1–2 kt (not a meaningful speed)."
+         "result": "pass",
+         "detail": "Flow aloft 299°–347° all afternoon."
         },
         {
-         "rule": "Rotor (lee side)",
-         "result": "fail",
-         "detail": "Lee side: wind from behind the ridge puts the launch in rotor."
+         "rule": "Flow aloft strength",
+         "result": "warn",
+         "detail": "299°–314° at 14–16 kt 5,200 ft above landing; 38–44 kt ~9,100 ft above landing. Cherry sits higher than POM, closer to it."
+        },
+        {
+         "rule": "Precipitation / convection",
+         "result": "pass",
+         "detail": "2–6%."
         }
        ],
-       "warnings": [],
-       "explanation": "The calmest afternoon of the three days, but the light wind is forecast from 130°–190°, behind this west-facing spur. Treat it as no-go unless the sock is truly calm or holds 300°–345°.",
+       "warnings": [
+        {
+         "severity": "caution",
+         "title": "Moderate-to-strong flow from ~300°–315° above",
+         "why": "Cherry has little wind tolerance and sits ~1,200 ft above its landing, closer to the stronger flow overhead from the grazing trough.",
+         "triggered_by": "GFS 299°–314° at 14–16 kt 5,200 ft above landing, 38–44 kt ~9,100 ft above landing",
+         "investigate": "Any irregular lift/sink or gusts over ~10 kt at launch → do not launch."
+        }
+       ],
+       "explanation": "The grid forecast is calm from 320° at midday, building to 5 G9–10 kt from 330° in mid-afternoon — within Cherry's limits but in its yellow band. Flow from ~300°–315° strengthens with height, and Cherry is sensitive to it, so fly the calm early part of the slot. Low confidence on a site with an uncertain face direction.",
        "sources": [
         {
          "label": "NWS hourly forecast — Cherry launch",
@@ -1981,115 +1946,115 @@
   {
    "label": "NWS forecast discussion list (SLC)",
    "url": "https://api.weather.gov/products/types/AFD/locations/SLC",
-   "fetched_at": "2026-12-14T09:17:10Z",
+   "fetched_at": "2026-12-15T15:11:14Z",
    "ok": true
   },
   {
    "label": "NWS forecast discussion (SLC)",
-   "url": "https://api.weather.gov/products/27d9bf51-2eaa-4e4b-a19e-34e2294c7e37",
-   "fetched_at": "2026-12-14T09:17:10Z",
+   "url": "https://api.weather.gov/products/4cf1ea60-9daf-41e2-81b0-d59e880244dc",
+   "fetched_at": "2026-12-15T15:11:14Z",
    "ok": true
   },
   {
    "label": "Winds aloft forecast (Open-Meteo GFS)",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=40.49&longitude=-111.868&hourly=wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa,wind_speed_800hPa,wind_direction_800hPa,geopotential_height_800hPa,wind_speed_750hPa,wind_direction_750hPa,geopotential_height_750hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_600hPa,wind_direction_600hPa,geopotential_height_600hPa&wind_speed_unit=kn&timezone=America%2FDenver&forecast_days=5&models=gfs_seamless",
-   "fetched_at": "2026-12-14T09:17:10Z",
+   "fetched_at": "2026-12-15T15:11:14Z",
    "ok": true
   },
   {
    "label": "Airport forecasts (KSLC,KPVU)",
    "url": "https://aviationweather.gov/api/data/taf?ids=KSLC,KPVU&format=json",
-   "fetched_at": "2026-12-14T09:17:11Z",
+   "fetched_at": "2026-12-15T15:11:14Z",
    "ok": true
   },
   {
    "label": "Airport observations (KSLC, 24 h)",
    "url": "https://aviationweather.gov/api/data/metar?ids=KSLC&format=json&hours=24",
-   "fetched_at": "2026-12-14T09:17:11Z",
+   "fetched_at": "2026-12-15T15:11:15Z",
    "ok": true
   },
   {
    "label": "Observations — Point of the Mountain (E7701)",
    "url": "https://api.weather.gov/stations/E7701/observations?limit=6",
-   "fetched_at": "2026-12-14T09:17:13Z",
+   "fetched_at": "2026-12-15T15:11:19Z",
    "ok": true
   },
   {
    "label": "Observations — Spanish Fork (FPS)",
    "url": "https://api.weather.gov/stations/FPS/observations?limit=6",
-   "fetched_at": "2026-12-14T09:17:14Z",
+   "fetched_at": "2026-12-15T15:11:19Z",
    "ok": true
   },
   {
    "label": "Observations — Draper (UT7)",
    "url": "https://api.weather.gov/stations/UT7/observations?limit=6",
-   "fetched_at": "2026-12-14T09:17:14Z",
+   "fetched_at": "2026-12-15T15:11:20Z",
    "ok": true
   },
   {
    "label": "Observations — Alpine (UTALP)",
    "url": "https://api.weather.gov/stations/UTALP/observations?limit=6",
-   "fetched_at": "2026-12-14T09:17:14Z",
+   "fetched_at": "2026-12-15T15:11:20Z",
    "ok": true
   },
   {
    "label": "Observations — Lehi (F3671)",
    "url": "https://api.weather.gov/stations/F3671/observations?limit=6",
-   "fetched_at": "2026-12-14T09:17:14Z",
+   "fetched_at": "2026-12-15T15:11:20Z",
    "ok": true
   },
   {
    "label": "Observations — South Valley Regional (KSVR)",
    "url": "https://api.weather.gov/stations/KSVR/observations?limit=6",
-   "fetched_at": "2026-12-14T09:17:14Z",
+   "fetched_at": "2026-12-15T15:11:20Z",
    "ok": true
   },
   {
    "label": "Observations — Salt Lake Intl (KSLC)",
    "url": "https://api.weather.gov/stations/KSLC/observations?limit=6",
-   "fetched_at": "2026-12-14T09:17:15Z",
+   "fetched_at": "2026-12-15T15:11:20Z",
    "ok": true
   },
   {
    "label": "Observations — Provo (KPVU)",
    "url": "https://api.weather.gov/stations/KPVU/observations?limit=6",
-   "fetched_at": "2026-12-14T09:17:15Z",
+   "fetched_at": "2026-12-15T15:11:20Z",
    "ok": true
   },
   {
    "label": "NWS grid lookup — POM South",
    "url": "https://api.weather.gov/points/40.4567,-111.9027",
-   "fetched_at": "2026-12-14T09:17:15Z",
+   "fetched_at": "2026-12-15T15:11:21Z",
    "ok": true
   },
   {
    "label": "NWS hourly forecast — POM South launch",
    "url": "https://api.weather.gov/gridpoints/SLC/98,162",
-   "fetched_at": "2026-12-14T09:17:15Z",
+   "fetched_at": "2026-12-15T15:11:21Z",
    "ok": true
   },
   {
    "label": "NWS grid lookup — POM North",
    "url": "https://api.weather.gov/points/40.4745,-111.8928",
-   "fetched_at": "2026-12-14T09:17:15Z",
+   "fetched_at": "2026-12-15T15:11:21Z",
    "ok": true
   },
   {
    "label": "NWS hourly forecast — POM North launch",
    "url": "https://api.weather.gov/gridpoints/SLC/99,162",
-   "fetched_at": "2026-12-14T09:17:16Z",
+   "fetched_at": "2026-12-15T15:11:21Z",
    "ok": true
   },
   {
    "label": "NWS grid lookup — Cherry",
    "url": "https://api.weather.gov/points/40.5153,-111.827",
-   "fetched_at": "2026-12-14T09:17:16Z",
+   "fetched_at": "2026-12-15T15:11:22Z",
    "ok": true
   },
   {
    "label": "NWS hourly forecast — Cherry launch",
    "url": "https://api.weather.gov/gridpoints/SLC/101,164",
-   "fetched_at": "2026-12-14T09:17:16Z",
+   "fetched_at": "2026-12-15T15:11:22Z",
    "ok": true
   }
  ]
