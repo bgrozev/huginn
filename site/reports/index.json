@@ -1,6 +1,11 @@
 {
  "reports": [
   {
+   "id": "2026-12-17T0140Z",
+   "generated_at": "2026-12-17T01:40:09Z",
+   "summary": "No go slots"
+  },
+  {
    "id": "2026-12-16T0923Z",
    "generated_at": "2026-12-16T09:23:50Z",
    "summary": "Go: POM South Fri PM, POM South Wed PM"
