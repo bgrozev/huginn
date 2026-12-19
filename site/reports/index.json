@@ -1,6 +1,11 @@
 {
  "reports": [
   {
+   "id": "2026-12-19T2340Z",
+   "generated_at": "2026-12-19T23:40:11Z",
+   "summary": "No go slots"
+  },
+  {
    "id": "2026-12-18T0004Z",
    "generated_at": "2026-12-18T00:04:06Z",
    "summary": "No go slots"
