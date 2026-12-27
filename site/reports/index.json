@@ -1,6 +1,11 @@
 {
  "reports": [
   {
+   "id": "2026-12-27T0015Z",
+   "generated_at": "2026-12-27T00:15:43Z",
+   "summary": "Go: POM North Sun PM"
+  },
+  {
    "id": "2026-12-26T0045Z",
    "generated_at": "2026-12-26T00:45:59Z",
    "summary": "Go: POM North Sun PM"
