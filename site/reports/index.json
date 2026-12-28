@@ -1,6 +1,11 @@
 {
  "reports": [
   {
+   "id": "2026-12-28T0027Z",
+   "generated_at": "2026-12-28T00:27:05Z",
+   "summary": "No go slots"
+  },
+  {
    "id": "2026-12-27T0015Z",
    "generated_at": "2026-12-27T00:15:43Z",
    "summary": "Go: POM North Sun PM"
